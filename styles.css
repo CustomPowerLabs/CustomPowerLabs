@@ -5,6 +5,7 @@
    03 Typography  08 Cards, process  13 Contact
    04 Buttons     09 Feature         14 Message and text pages
    05 Header      10 Assembly stage  15 Footer           17 Cookie choice
+   18 Service and tool pages             19 Board stage
    Short rules sit on one line; breakpoints live beside the component they change.
    ========================================================================== */
 
@@ -1783,3 +1784,142 @@ a.card:focus-visible { outline-offset: -3px; border-radius: 0; }
 
 /* Consecutive sections on service and tool pages share one gap */
 :is(.page-service, .page-tool) .section:not(.cta) + .section:not(.cta) { padding-top: 0; }
+
+/* 19 Board stage ----------------------------------------------------------- */
+/* A board you can look inside. reveal/stage.js mounts a WebGL canvas over the still
+   image when the stage nears the screen; the canvas paints the page's own background,
+   so it has no visible edge. Without JS or WebGL2 the still image is the whole show. */
+.section-boards { border-bottom: 1px solid var(--line); }
+.page-service .section-boards { border-bottom: 0; }
+.section-boards .section-head { margin-bottom: clamp(24px, 3vw, 40px); }
+
+.board-stage { --board-ratio: 1.36; position: relative; display: grid; gap: clamp(20px, 4vw, 40px); }
+
+.board-view { position: relative; min-width: 0; height: min(100vw / var(--board-ratio), 78svh); }
+.board-poster, .board-canvas { position: absolute; transition: opacity 0.7s var(--ease); }
+/* The still shows the board at 90.4% of its own frame; these insets put it exactly where the
+   canvas draws it (86.5% of the view on small screens, 76.9% on wide ones). */
+.board-poster { inset: 2.15%; width: 95.7%; height: 95.7%; object-fit: contain; }
+.board-canvas { inset: 0; display: block; width: 100%; height: 100%; opacity: 0; cursor: crosshair; }
+
+/* The canvas carries a little film grain; feathering its rim keeps the frame from showing on the page. */
+.board-canvas {
+  --feather: 3%;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--feather), #000 calc(100% - var(--feather)), transparent), linear-gradient(to bottom, transparent, #000 var(--feather), #000 calc(100% - var(--feather)), transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 var(--feather), #000 calc(100% - var(--feather)), transparent), linear-gradient(to bottom, transparent, #000 var(--feather), #000 calc(100% - var(--feather)), transparent);
+  mask-composite: intersect;
+}
+
+.board-view.is-loading .board-poster { opacity: 0.4; }
+.board-view.is-live .board-poster { opacity: 0; }
+.board-view.is-live .board-canvas { opacity: 1; }
+
+/* A thin bar sweeps under the board while its layers download */
+.board-view.is-loading::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: min(220px, 40%);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  animation: board-load 1.4s var(--ease) infinite;
+}
+
+@keyframes board-load {
+  from { transform: translateX(-150%); opacity: 0; }
+  50% { opacity: 1; }
+  to { transform: translateX(50%); opacity: 0; }
+}
+
+.board-hint, .board-load { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); }
+.board-hint { top: 100%; bottom: auto; } /* under the board on small screens, where it fills the view */
+
+.board-hint {
+  width: max-content;
+  max-width: 90%;
+  color: var(--text-3);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s var(--ease);
+}
+
+.board-view.is-live .board-hint { opacity: 1; transition-delay: 1.6s; }
+.board-stage.is-touched .board-hint { opacity: 0; transition-delay: 0s; }
+.board-load { z-index: 1; }
+.board-load[hidden] { display: none; }
+
+/* On small screens the board sits between the switch and the text; from 1000px the text is a column beside it. */
+.board-side { display: contents; }
+.board-picks, .board-info { margin-inline: var(--gutter); }
+.board-picks { order: 1; }
+.board-view { order: 2; margin-bottom: 12px; }
+.board-info { order: 3; }
+
+.board-picks { display: flex; flex-wrap: wrap; gap: 8px; }
+html:not(.js) .board-picks { display: none; }
+
+.board-picks button {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 10px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: none;
+  color: var(--text-2);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease), background-color 0.3s var(--ease);
+}
+
+.board-picks button .mono { color: var(--text-3); font-size: 0.6875rem; letter-spacing: 0.1em; }
+@media (max-width: 440px) { .board-picks button .mono { display: none; } }
+.board-picks button:hover { border-color: rgba(255, 255, 255, 0.42); color: var(--text); }
+.board-picks button[aria-pressed="true"] { border-color: rgba(var(--accent-rgb), 0.6); background: rgba(var(--accent-rgb), 0.08); color: var(--text); }
+.board-picks button[aria-pressed="true"] .mono { color: var(--accent); }
+
+.board-info { display: grid; gap: 22px; align-content: start; }
+.board-info[hidden] { display: none; }
+.board-info h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.1; letter-spacing: -0.02em; }
+.board-info > p { max-width: 44ch; color: var(--text-2); text-wrap: pretty; }
+
+.board-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 24px; max-width: 360px; padding-block: 22px; border-block: 1px solid var(--line); }
+.board-stats > div { display: flex; flex-direction: column; gap: 6px; }
+.board-stats dt { color: var(--text-3); font: 500 0.6875rem/1.4 var(--font-mono); letter-spacing: 0.12em; text-transform: uppercase; }
+.board-stats dd { order: -1; font: 500 1.625rem/1.1 var(--font-display); letter-spacing: -0.02em; }
+
+/* The stack, top to bottom. Copper-coloured rows are the layers the reveal shows. */
+.board-layers { display: grid; gap: 2px; max-width: 360px; }
+
+.board-layers li {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  color: var(--text-3);
+  font-size: 0.875rem;
+}
+
+.board-layers .mono { font-size: 0.6875rem; letter-spacing: 0.1em; }
+.board-layers li::after { content: ""; width: 44px; height: 2px; border-radius: 1px; background: var(--line-strong); }
+.board-layers .is-shown { color: var(--text); }
+.board-layers .is-shown .mono { color: #d99a6c; }
+.board-layers .is-shown::after { height: 3px; background: linear-gradient(90deg, #b9743f, #f0c08f); }
+
+@media (min-width: 1000px) {
+  .board-stage { grid-template-columns: minmax(300px, 380px) minmax(0, 1fr); align-items: center; gap: 0; padding-left: var(--edge); }
+  .board-side { display: grid; gap: 28px; align-content: start; }
+  .board-picks, .board-info { margin-inline: 0; }
+  .board-view { margin-bottom: 0; }
+  .board-hint { top: auto; bottom: 14px; }
+  .board-view { height: clamp(480px, 80vh, 860px); }
+  .board-poster { inset: 7.45%; width: 85.1%; height: 85.1%; }
+  .board-canvas { --feather: 6%; }
+}

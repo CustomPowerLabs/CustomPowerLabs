@@ -62,7 +62,7 @@
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=20261124a">
+  <link rel="stylesheet" href="/styles.css?v=20261201a">
   <link rel="preload" as="image" type="image/webp" href="/img/talos-5/hero-blueprint-1500.webp" fetchpriority="high"
         imagesrcset="/img/talos-5/hero-blueprint-900.webp 900w, /img/talos-5/hero-blueprint-1500.webp 1500w" imagesizes="(max-width: 900px) 100vw, 60vw">
   <link rel="preload" as="image" type="image/webp" href="/img/talos-5/hero-render-1500.webp"
@@ -286,6 +286,74 @@
       </div>
     </section>
 
+    <!-- Boards: reveal/stage.js mounts the layer reveal over the still image.
+         Without JS or WebGL2 the still image and the text stand on their own. -->
+    <section class="section section-boards" id="boards">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Electronics</p>
+          <h2>Look inside the boards we design.</h2>
+        </div>
+      </div>
+
+      <div class="board-stage" data-board-stage>
+        <div class="board-side">
+          <div class="board-picks" role="group" aria-label="Choose a board">
+            <button type="button" data-board-pick="h264" aria-pressed="true"><span class="mono">01</span> Camera computer</button>
+            <button type="button" data-board-pick="motor" aria-pressed="false"><span class="mono">02</span> Motor controller</button>
+          </div>
+
+          <article class="board-info" data-board="h264" data-ratio="1.36" data-manifest="/img/boards/h264/"
+                   data-poster="/img/boards/h264/poster.webp" data-poster-alt="The camera computer board: black solder mask, gold pads and white silkscreen"
+                   data-label="The camera computer board. Move the pointer over it to look down through its copper layers.">
+            <h3>H.264 camera computer</h3>
+            <p>An STM32MP257 processor with DDR4 memory, eMMC storage, Ethernet and USB&#8209;C, on a six-layer impedance-controlled board.</p>
+            <dl class="board-stats">
+              <div><dt>Copper layers</dt><dd>6</dd></div>
+              <div><dt>Components</dt><dd>426</dd></div>
+              <div><dt>Vias</dt><dd>902</dd></div>
+              <div><dt>Of track</dt><dd>11.5&nbsp;m</dd></div>
+            </dl>
+            <ol class="board-layers" aria-label="Copper layers, top to bottom">
+              <li class="is-shown"><span class="mono">L1</span> Components and signal</li>
+              <li><span class="mono">L2</span> Ground plane</li>
+              <li class="is-shown"><span class="mono">L3</span> DDR4 and clocks</li>
+              <li class="is-shown"><span class="mono">L4</span> Signal and power</li>
+              <li><span class="mono">L5</span> Ground plane</li>
+              <li class="is-shown"><span class="mono">L6</span> Components and signal</li>
+            </ol>
+            <a class="link-arrow" href="/pcb-design">High-speed PCB design <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="board-info" data-board="motor" data-ratio="0.91" data-manifest="/img/boards/motor/"
+                   data-poster="/img/boards/motor/poster.webp" data-poster-alt="The motor controller board: black solder mask, gold pads and white silkscreen"
+                   data-label="The motor controller board. Move the pointer over it to look down through its copper layers." hidden>
+            <h3>CAN bus motor controller</h3>
+            <p>A three-phase motor drive with a CAN bus interface. Six power MOSFETs and the controller that drives them share a 55 × 61&nbsp;mm four-layer board.</p>
+            <dl class="board-stats">
+              <div><dt>Copper layers</dt><dd>4</dd></div>
+              <div><dt>Components</dt><dd>93</dd></div>
+              <div><dt>Vias</dt><dd>353</dd></div>
+              <div><dt>Phases</dt><dd>3</dd></div>
+            </dl>
+            <ol class="board-layers" aria-label="Copper layers, top to bottom">
+              <li class="is-shown"><span class="mono">L1</span> Components and power</li>
+              <li><span class="mono">L2</span> Ground plane</li>
+              <li class="is-shown"><span class="mono">L3</span> Signal and power</li>
+              <li><span class="mono">L4</span> Ground</li>
+            </ol>
+            <a class="link-arrow" href="/power-electronics">Power electronics and motor drives <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+
+        <div class="board-view">
+          <img class="board-poster" src="/img/boards/h264/poster.webp" srcset="/img/boards/h264/poster-800.webp 800w, /img/boards/h264/poster.webp 1600w" sizes="(max-width: 1000px) 96vw, 60vw" alt="The camera computer board: black solder mask, gold pads and white silkscreen" width="1600" height="1173" loading="lazy">
+          <p class="board-hint mono" data-touch="Drag across the board to look inside" aria-hidden="true">Move over the board to look inside</p>
+          <button type="button" class="btn btn-ghost board-load" data-board-load hidden>Load the interactive board</button>
+        </div>
+      </div>
+    </section>
+
     <!-- Process -->
     <section class="section" id="process">
       <div class="container">
@@ -426,6 +494,7 @@
     </div>
   </footer>
 
-  <script src="/script.js?v=20261124a" defer onerror="document.documentElement.classList.remove('js')"></script>
+  <script type="module" src="/reveal/stage.js?v=20261201a"></script>
+  <script src="/script.js?v=20261201a" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

@@ -70,7 +70,7 @@
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=20261124a">
+  <link rel="stylesheet" href="/styles.css?v=20261201a">
 </head>
 <body class="page-service">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -111,6 +111,46 @@
           <div><dt>Control</dt><dd>FOC and sensorless</dd></div>
           <div><dt>Comms</dt><dd>CAN bus</dd></div>
         </dl>
+      </div>
+    </section>
+
+    <!-- A board to look inside: reveal/stage.js mounts the layer reveal over the still image.
+         Without JS or WebGL2 the still image and the text stand on their own. -->
+    <section class="section section-boards">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Our work</p>
+          <h2>A motor drive we designed, layer by layer.</h2>
+        </div>
+      </div>
+
+      <div class="board-stage" data-board-stage style="--board-ratio: 0.91">
+        <div class="board-side">
+          <article class="board-info" data-board="motor" data-ratio="0.91" data-manifest="/img/boards/motor/"
+                   data-poster="/img/boards/motor/poster.webp" data-poster-alt="The motor controller board: black solder mask, gold pads and white silkscreen"
+                   data-label="The motor controller board. Move the pointer over it to look down through its copper layers.">
+            <h3>CAN bus motor controller</h3>
+            <p>A three-phase motor drive with a CAN bus interface. Six power MOSFETs and the controller that drives them share a 55 × 61&nbsp;mm four-layer board.</p>
+            <dl class="board-stats">
+              <div><dt>Copper layers</dt><dd>4</dd></div>
+              <div><dt>Components</dt><dd>93</dd></div>
+              <div><dt>Vias</dt><dd>353</dd></div>
+              <div><dt>Phases</dt><dd>3</dd></div>
+            </dl>
+            <ol class="board-layers" aria-label="Copper layers, top to bottom">
+              <li class="is-shown"><span class="mono">L1</span> Components and power</li>
+              <li><span class="mono">L2</span> Ground plane</li>
+              <li class="is-shown"><span class="mono">L3</span> Signal and power</li>
+              <li><span class="mono">L4</span> Ground</li>
+            </ol>
+          </article>
+        </div>
+
+        <div class="board-view">
+          <img class="board-poster" src="/img/boards/motor/poster.webp" srcset="/img/boards/motor/poster-800.webp 800w, /img/boards/motor/poster.webp 1600w" sizes="(max-width: 1000px) 96vw, 60vw" alt="The motor controller board: black solder mask, gold pads and white silkscreen" width="1456" height="1600" loading="lazy">
+          <p class="board-hint mono" data-touch="Drag across the board to look inside" aria-hidden="true">Move over the board to look inside</p>
+          <button type="button" class="btn btn-ghost board-load" data-board-load hidden>Load the interactive board</button>
+        </div>
       </div>
     </section>
 
@@ -277,6 +317,7 @@
     </div>
   </footer>
 
-  <script src="/script.js?v=20261124a" defer onerror="document.documentElement.classList.remove('js')"></script>
+  <script type="module" src="/reveal/stage.js?v=20261201a"></script>
+  <script src="/script.js?v=20261201a" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
