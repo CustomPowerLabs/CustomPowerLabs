@@ -3,6 +3,7 @@
 > CustomPowerLabs is a prototype engineering consultancy based in Hampshire, England, working with start-ups and established companies across the UK. One team designs the electronics, RF, power electronics, firmware and mechanics of a product and builds the working prototype.
 
 - Founders: Oliver Saunders-Smith (co-founder, engineering) and Joe Grindley (co-founder, projects and business).
+- Company: CustomPowerLabs is the trading name of Custom Power Labs Ltd, registered in England and Wales with company number 17617219, incorporated 3 December 2026. Registered office: 4 Andrews Close, Church Crookham, Fleet, England, GU52 6HF.
 - Contact: info@custompowerlabs.com, +44 7393 312569, or the form at https://custompowerlabs.com/contact. The first conversation is free.
 - How projects run: a free discovery call, then a proposal with a fixed scope, timeline and price, regular design reviews, and hand-over of a working prototype with its design files.
 

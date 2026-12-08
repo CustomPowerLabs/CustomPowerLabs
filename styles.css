@@ -1491,6 +1491,8 @@ form.is-busy button[type="submit"]::after {
 .footer-social { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .footer-social button { padding: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; color: inherit; cursor: pointer; transition: color 0.2s var(--ease); }
 .footer-social button:hover { color: var(--text); }
+/* Statutory company details on their own row, written by _company/apply.mjs */
+.footer-legal { flex-basis: 100%; margin: 0; }
 .footer-nav [aria-current="page"] { color: var(--text); }
 
 @media (max-width: 760px) {

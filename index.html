@@ -31,20 +31,57 @@
         "@id": "https://custompowerlabs.com/#organization",
         "name": "CustomPowerLabs",
         "alternateName": "Custom Power Labs",
+        "legalName": "Custom Power Labs Ltd",
+        "foundingDate": "2026-12-03",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "17617219"
+        },
         "url": "https://custompowerlabs.com/",
         "logo": "https://custompowerlabs.com/img/Logo.png",
         "image": "https://custompowerlabs.com/img/talos-5/og.jpg",
         "description": "Prototype engineering consultancy in Hampshire, UK. PCB and electronics design, RF and wireless, power electronics and motor drives, embedded firmware and FPGA, mechanical design and simulation, and prototype build.",
         "email": "info@custompowerlabs.com",
         "telephone": "+44 7393 312569",
-        "address": { "@type": "PostalAddress", "addressRegion": "Hampshire", "addressCountry": "GB" },
-        "areaServed": { "@type": "Country", "name": "United Kingdom" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Hampshire",
+          "addressCountry": "GB"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
         "founder": [
-          { "@type": "Person", "name": "Oliver Saunders-Smith", "jobTitle": "Co-founder, Engineering" },
-          { "@type": "Person", "name": "Joe Grindley", "jobTitle": "Co-founder, Projects and business" }
+          {
+            "@type": "Person",
+            "name": "Oliver Saunders-Smith",
+            "jobTitle": "Co-founder, Engineering"
+          },
+          {
+            "@type": "Person",
+            "name": "Joe Grindley",
+            "jobTitle": "Co-founder, Projects and business"
+          }
         ],
-        "knowsAbout": ["Prototype development", "PCB design", "High-speed PCB design", "RF design", "Power electronics", "Motor control", "Embedded firmware", "FPGA design", "Mechanical design", "Finite element analysis", "Computational fluid dynamics"],
-        "sameAs": ["https://twitter.com/CustomPowerLabs", "https://www.instagram.com/CustomPowerLabs/"]
+        "knowsAbout": [
+          "Prototype development",
+          "PCB design",
+          "High-speed PCB design",
+          "RF design",
+          "Power electronics",
+          "Motor control",
+          "Embedded firmware",
+          "FPGA design",
+          "Mechanical design",
+          "Finite element analysis",
+          "Computational fluid dynamics"
+        ],
+        "sameAs": [
+          "https://twitter.com/CustomPowerLabs",
+          "https://www.instagram.com/CustomPowerLabs/"
+        ]
       },
       {
         "@type": "WebSite",
@@ -52,7 +89,9 @@
         "name": "CustomPowerLabs",
         "alternateName": "Custom Power Labs",
         "url": "https://custompowerlabs.com/",
-        "publisher": { "@id": "https://custompowerlabs.com/#organization" }
+        "publisher": {
+          "@id": "https://custompowerlabs.com/#organization"
+        }
       }
     ]
   }
@@ -62,7 +101,7 @@
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=20261201a">
+  <link rel="stylesheet" href="/styles.css?v=20261208a">
   <link rel="preload" as="image" type="image/webp" href="/img/talos-5/hero-blueprint-1500.webp" fetchpriority="high"
         imagesrcset="/img/talos-5/hero-blueprint-900.webp 900w, /img/talos-5/hero-blueprint-1500.webp 1500w" imagesizes="(max-width: 900px) 100vw, 60vw">
   <link rel="preload" as="image" type="image/webp" href="/img/talos-5/hero-render-1500.webp"
@@ -486,15 +525,16 @@
       <svg viewBox="0 0 1200 150"><text x="2" y="118" textLength="1196" lengthAdjust="spacing">CustomPowerLabs</text></svg>
     </div>
     <div class="container footer-base">
-      <span>© <span data-year>2026</span> CustomPowerLabs. All rights reserved.</span>
+      <!-- company:copyright --><span>© <span data-year>2026</span> Custom Power Labs Ltd. All rights reserved.</span><!-- /company:copyright -->
       <span class="footer-social">
         <a href="https://twitter.com/CustomPowerLabs" target="_blank" rel="noopener">X</a>
         <a href="https://www.instagram.com/CustomPowerLabs/" target="_blank" rel="noopener">Instagram</a>
       </span>
+      <!-- company:legal --><p class="footer-legal">Custom Power Labs Ltd · Registered in England and Wales · Company number 17617219 · Registered office: 4 Andrews Close, Church Crookham, Fleet, England, GU52 6HF</p><!-- /company:legal -->
     </div>
   </footer>
 
-  <script type="module" src="/reveal/stage.js?v=20261201a"></script>
-  <script src="/script.js?v=20261201a" defer onerror="document.documentElement.classList.remove('js')"></script>
+  <script type="module" src="/reveal/stage.js?v=20261208a"></script>
+  <script src="/script.js?v=20261208a" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
