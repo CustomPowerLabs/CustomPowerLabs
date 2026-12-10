@@ -1,0 +1,7 @@
+{
+  "default_view": "metal",
+  "stress_toggle": true,
+  "stress_default": false,
+  "exaggeration_max": 1,
+  "pair_offset_m": [0.15, 0, 0]
+}

@@ -70,7 +70,7 @@
 
   <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=20261208a">
+  <link rel="stylesheet" href="/styles.css?v=20261210a">
 </head>
 <body class="page-service">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -111,6 +111,33 @@
           <div><dt>Fluids</dt><dd>CFD</dd></div>
           <div><dt>Fields</dt><dd>Electromagnetic</dd></div>
         </dl>
+      </div>
+    </section>
+
+    <!-- A part to redesign: the 3D demonstration in /demos/bell-crank/, dressed by styles.css section 20.
+         It loads as the stage is reached (on a tap on touch screens); until then, or without WebGL, the picture stands in. -->
+    <section class="section section-demo" id="generative-design">
+      <link rel="stylesheet" href="/demos/bell-crank/viewer.css?v=f2d8e041ecb0">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Generative design</p>
+          <div>
+            <h2>Let the forces design the part.</h2>
+            <p class="lede">A hydraulic cylinder pushes a crank. Watch the crank get redesigned around the forces in it, then load it yourself.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-stage cpl-demo cpl-machine" data-demo-stage data-demo="/demos/bell-crank/" data-demo-src="/demos/bell-crank/embed.js?v=f2d8e041ecb0">
+        <div class="cpl-demo-view">
+          <img class="cpl-demo-poster" src="/demos/bell-crank/poster.webp" width="1440" height="683" alt="A hydraulic cylinder pushing a machined aluminium crank, linked by a rod to a second crank and a spring.">
+          <p class="demo-hint mono" aria-hidden="true">Drag to turn it</p>
+          <button type="button" class="cpl-demo-load" data-demo-load hidden>Explore it in 3D</button>
+        </div>
+        <div class="cpl-demo-panel">
+          <!-- The demonstration's own steps, shown while it loads -->
+          <ol class="demo-steps" aria-hidden="true"><li class="is-on">The machine</li><li>Generative design</li><li>Stress test</li></ol>
+        </div>
       </div>
     </section>
 
@@ -260,6 +287,6 @@
     </div>
   </footer>
 
-  <script src="/script.js?v=20261208a" defer onerror="document.documentElement.classList.remove('js')"></script>
+  <script src="/script.js?v=20261210a" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

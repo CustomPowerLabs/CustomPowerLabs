@@ -669,6 +669,68 @@
     el.textContent = new Date().getFullYear();
   });
 
+  // Interactive demonstrations: a large 3D build in /demos/, fetched only when
+  // its stage is reached, or on a tap where data and battery matter more.
+  document.querySelectorAll('[data-demo-src]').forEach((stage) => {
+    const view = stage.querySelector('.cpl-demo-view');
+    const button = stage.querySelector('[data-demo-load]');
+    // With the browser's data saver on, the demonstration shows the button itself.
+    const saver = Boolean(navigator.connection && navigator.connection.saveData);
+
+    // Its caption and button lie over the picture; ours read better in the column.
+    const tidy = new MutationObserver(() => {
+      const column = stage.querySelector('.cpl-machine-controls');
+      const words = [...view.querySelectorAll('.cpl-machine-caption, .cpl-machine-action')];
+      if (!column || words.length < 2) return;
+      tidy.disconnect();
+      column.append(...words);
+      stage.classList.add('is-ready');
+    });
+    tidy.observe(stage, { childList: true, subtree: true });
+
+    // The wheel scrolls the page, as it does everywhere else; with Ctrl (or a
+    // trackpad pinch) it zooms the model.
+    view.addEventListener('wheel', (event) => {
+      if (!event.ctrlKey) event.stopPropagation();
+    }, { capture: true, passive: true });
+
+    view.addEventListener('pointerdown', () => stage.classList.add('is-touched'));
+
+    const start = () => {
+      const module = document.createElement('script');
+      module.type = 'module';
+      module.src = stage.dataset.demoSrc;
+      view.classList.toggle('is-loading', !saver);
+      module.addEventListener('error', () => {
+        view.classList.remove('is-loading');
+        module.remove();
+        offer();
+      });
+      document.body.append(module);
+    };
+
+    const offer = () => {
+      button.hidden = false;
+      button.addEventListener('click', () => {
+        button.hidden = true;
+        start();
+      }, { once: true });
+    };
+
+    if (!saver && window.matchMedia('(pointer: coarse)').matches) {
+      offer();
+    } else if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        start();
+      });
+      observer.observe(stage);
+    } else {
+      start();
+    }
+  });
+
   // Contact form: preselect the enquiry type from ?enquiry=...
   const enquiry = document.getElementById('enquiry');
   const wanted = new URLSearchParams(window.location.search).get('enquiry');

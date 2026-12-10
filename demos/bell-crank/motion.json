@@ -1,0 +1,104 @@
+{
+  "format": "cpl-motion",
+  "version": 1,
+  "encoding": "float32-binary",
+  "rule": "A part's transform at a crank angle: p' = R(angle about +y) (diag(scale) p) + translation, on the part's rest pose (the crank angle 0, where every transform is the identity), world frame, metres; the quaternion is [w, x, y, z]. A part that never moves is in `fixed`; the parts of a track move together.",
+  "samples": 81,
+  "theta_deg": [-20.0, -19.5, -19.0, -18.5, -18.0, -17.5, -17.0, -16.5, -16.0, -15.5, -15.0, -14.5, -14.0, -13.5, -13.0, -12.5, -12.0, -11.5, -11.0, -10.5, -10.0, -9.5, -9.0, -8.5, -8.0, -7.5, -7.0, -6.5, -6.0, -5.5, -5.0, -4.5, -4.0, -3.5, -3.0, -2.5, -2.0, -1.5, -1.0, -0.5, 0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0, 10.5, 11.0, 11.5, 12.0, 12.5, 13.0, 13.5, 14.0, 14.5, 15.0, 15.5, 16.0, 16.5, 17.0, 17.5, 18.0, 18.5, 19.0, 19.5, 20.0],
+  "fixed": ["base_plate", "bracket_pivot", "bolt_pivot_1", "bolt_pivot_2", "bolt_pivot_3", "bolt_pivot_4", "bracket_rocker", "bolt_rocker_1", "bolt_rocker_2", "bolt_rocker_3", "bolt_rocker_4", "bracket_cylinder", "bolt_cylinder_1", "bolt_cylinder_2", "bolt_cylinder_3", "bolt_cylinder_4", "bracket_loadcyl", "bolt_loadcyl_1", "bolt_loadcyl_2", "bolt_loadcyl_3", "bolt_loadcyl_4", "pin_p0", "washer_p0_l", "circlip_p0_l", "washer_p0_r", "circlip_p0_r", "pin_g", "washer_g_l", "circlip_g_l", "washer_g_r", "circlip_g_r", "pin_a", "washer_a_l", "circlip_a_l", "washer_a_r", "circlip_a_r", "pin_s", "washer_s_l", "circlip_s_l", "washer_s_r", "circlip_s_r"],
+  "tracks": [
+    {
+      "parts": ["pin_p1", "washer_p1_l", "circlip_p1_l", "washer_p1_r", "circlip_p1_r", "piston_rod", "rod_end_fork", "rod_locknut"],
+      "translation_m": {
+        "offset": 0,
+        "floats": 243
+      },
+      "quaternion": {
+        "offset": 972,
+        "floats": 324
+      }
+    },
+    {
+      "parts": ["pin_p2", "washer_p2_l", "circlip_p2_l", "washer_p2_r", "circlip_p2_r", "pin_r", "washer_r_l", "circlip_r_l", "washer_r_r", "circlip_r_r", "pushrod", "pushrod_fork_p2", "pushrod_fork_r", "pushrod_nut_p2", "pushrod_nut_r"],
+      "translation_m": {
+        "offset": 2268,
+        "floats": 243
+      },
+      "quaternion": {
+        "offset": 3240,
+        "floats": 324
+      }
+    },
+    {
+      "parts": ["pin_q", "washer_q_l", "circlip_q_l", "washer_q_r", "circlip_q_r", "loadcyl_rod", "loadcyl_fork", "loadcyl_locknut", "return_spring_seat", "return_spring_nut"],
+      "translation_m": {
+        "offset": 4536,
+        "floats": 243
+      },
+      "quaternion": {
+        "offset": 5508,
+        "floats": 324
+      }
+    },
+    {
+      "parts": ["cyl_barrel", "cyl_cap_rear", "cyl_cap_front", "cyl_fitting_rear", "cyl_fitting_front", "cyl_wiper", "tie_rod_1", "nut_rear_1", "nut_front_1", "tie_rod_2", "nut_rear_2", "nut_front_2", "tie_rod_3", "nut_rear_3", "nut_front_3", "tie_rod_4", "nut_rear_4", "nut_front_4"],
+      "translation_m": {
+        "offset": 6804,
+        "floats": 243
+      },
+      "quaternion": {
+        "offset": 7776,
+        "floats": 324
+      }
+    },
+    {
+      "parts": ["rocker"],
+      "translation_m": {
+        "offset": 9072,
+        "floats": 243
+      },
+      "quaternion": {
+        "offset": 10044,
+        "floats": 324
+      }
+    },
+    {
+      "parts": ["loadcyl_body"],
+      "translation_m": {
+        "offset": 11340,
+        "floats": 243
+      },
+      "quaternion": {
+        "offset": 12312,
+        "floats": 324
+      }
+    },
+    {
+      "parts": ["return_spring"],
+      "translation_m": {
+        "offset": 13608,
+        "floats": 243
+      },
+      "quaternion": {
+        "offset": 14580,
+        "floats": 324
+      },
+      "scale": {
+        "offset": 15876,
+        "floats": 243
+      }
+    },
+    {
+      "parts": ["crank"],
+      "translation_m": {
+        "offset": 16848,
+        "floats": 243
+      },
+      "quaternion": {
+        "offset": 17820,
+        "floats": 324
+      }
+    }
+  ]
+}
+

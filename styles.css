@@ -5,7 +5,7 @@
    03 Typography  08 Cards, process  13 Contact
    04 Buttons     09 Feature         14 Message and text pages
    05 Header      10 Assembly stage  15 Footer           17 Cookie choice
-   18 Service and tool pages             19 Board stage
+   18 Service and tool pages             19 Board stage     20 Demonstration stage
    Short rules sit on one line; breakpoints live beside the component they change.
    ========================================================================== */
 
@@ -1924,4 +1924,227 @@ html:not(.js) .board-picks { display: none; }
   .board-view { height: clamp(480px, 80vh, 860px); }
   .board-poster { inset: 7.45%; width: 85.1%; height: 85.1%; }
   .board-canvas { --feather: 6%; }
+}
+
+/* 20 Demonstration stage -------------------------------------------------- */
+/* /demos/bell-crank is a finished build that is replaced whole, so everything we
+   change about it is changed here: its frame and title go, and it is laid out
+   like the board stage, with its steps, words and sliders in a column and the
+   machine running off the edge of the page. script.js moves its caption and its
+   button into that column. Its comparison table, scale figures and small print
+   are left out: on this page it is there to show the method. */
+#generative-design :is(.cpl-machine-heading, .cpl-machine-readouts, .cpl-machine-live, .cpl-machine-key-ticks, .cpl-machine-key-marks, .cpl-machine-details) { display: none; }
+
+.section-demo .section-head { margin-bottom: 0; } /* the picture has room of its own at the top */
+.section-demo .section-head h2 { max-width: none; }
+.section-demo .section-head .lede { margin-top: 20px; }
+
+#generative-design .demo-stage { gap: clamp(20px, 4vw, 32px); border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+
+/* The machine. Feathered, so the edge of the picture never shows on the page. */
+/* It frames a part high, to leave room for the controls that were over it, so a
+   little of the view's empty foot (--below) hangs over whatever comes next. */
+#generative-design .cpl-demo-view {
+  --height: min(80vw, 440px, 64svh);
+  --below: calc(var(--height) * 0.08);
+  height: calc(var(--height) + var(--below));
+  min-height: 0;
+  max-height: none;
+  margin-bottom: calc(var(--below) * -1);
+  aspect-ratio: auto;
+  background: none;
+}
+
+
+#generative-design .cpl-demo-canvas {
+  --feather: 7%;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--feather), #000 calc(100% - var(--feather)), transparent), linear-gradient(to bottom, transparent, #000 var(--feather), #000 calc(100% - var(--feather) - var(--below)), transparent calc(100% - var(--below)));
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 var(--feather), #000 calc(100% - var(--feather)), transparent), linear-gradient(to bottom, transparent, #000 var(--feather), #000 calc(100% - var(--feather) - var(--below)), transparent calc(100% - var(--below)));
+  mask-composite: intersect;
+}
+
+/* The still, with its machine where the moving one will appear */
+#generative-design .cpl-demo-poster {
+  inset: calc(var(--height) * var(--poster-top, 0.2)) auto auto -4%;
+  width: 110%;
+  max-width: none;
+  height: auto;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 72%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 72%, transparent);
+  mask-composite: intersect;
+}
+
+#generative-design .cpl-demo-view.is-loading::after {
+  bottom: var(--below);
+  left: 50%;
+  width: min(220px, 40%);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 1;
+  animation: board-load 1.4s var(--ease) infinite;
+}
+
+#generative-design .cpl-demo-load { top: auto; bottom: calc(var(--below) + clamp(16px, 4vw, 32px)); transform: translateX(-50%); min-height: 52px; padding: 0 28px; border-radius: var(--r-sm); font: 500 1rem/1 var(--font-body); white-space: nowrap; }
+
+.demo-hint {
+  position: absolute;
+  z-index: 2;
+  bottom: calc(14px + var(--below));
+  left: 50%;
+  color: var(--text-3);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s var(--ease);
+}
+
+.demo-stage[data-act="1"] .is-live .demo-hint { opacity: 1; transition-delay: 1.6s; }
+.demo-stage.is-touched .is-live .demo-hint { opacity: 0; transition-delay: 0s; }
+
+/* The column: steps, then the words for the step, then whatever it lets you do */
+#generative-design .cpl-demo-panel { position: relative; z-index: 1; padding: 0; border: 0; margin-inline: var(--gutter); }
+#generative-design .cpl-demo-controls { position: static; display: flex; flex-direction: column; gap: 0; }
+
+#generative-design :is(.cpl-machine-chips, .demo-steps) {
+  order: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  -webkit-mask-image: none;
+  mask-image: none;
+  counter-reset: step;
+}
+
+#generative-design :is(.cpl-demo-chip, .demo-steps li) {
+  counter-increment: step;
+  display: flex;
+  flex-direction: column;
+  min-height: 44px;
+  padding: 10px 0 0;
+  border: 0;
+  border-top: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--text-3);
+  font: 500 0.8125rem/1.3 var(--font-body);
+  text-align: left;
+  white-space: normal;
+  transition: color 0.35s var(--ease), border-color 0.35s var(--ease);
+}
+
+#generative-design :is(.cpl-demo-chip, .demo-steps li)::before {
+  content: counter(step, decimal-leading-zero);
+  margin-bottom: 4px;
+  font: 500 0.6875rem/1.3 var(--font-mono);
+  letter-spacing: 0.1em;
+  transition: color 0.35s var(--ease);
+}
+
+#generative-design .cpl-demo-chip:hover { color: var(--text); }
+#generative-design :is(.cpl-demo-chip[aria-pressed="true"], .demo-steps .is-on) { border-color: var(--accent); color: var(--text); }
+#generative-design :is(.cpl-demo-chip[aria-pressed="true"], .demo-steps .is-on)::before { color: var(--accent); }
+
+#generative-design .cpl-demo-controls > .cpl-machine-caption {
+  position: static;
+  order: 2;
+  max-width: none;
+  min-height: 3.6em;
+  margin-top: 28px;
+  font: 500 1.625rem/1.2 var(--font-display);
+  letter-spacing: -0.02em;
+  text-shadow: none;
+  text-wrap: balance;
+}
+
+#generative-design [data-act="3"] .cpl-demo-controls > .cpl-machine-caption { min-height: 0; }
+
+#generative-design .cpl-machine-cards { order: 3; position: static; height: auto; margin-top: 20px; opacity: 1; visibility: visible; }
+#generative-design .cpl-machine-cards.is-shown { display: block; animation: reveal 0.8s var(--ease-out) backwards; }
+#generative-design .cpl-machine-cards:not(.is-shown) { display: none; }
+
+#generative-design .cpl-machine-card {
+  position: static;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  width: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  translate: none;
+}
+
+#generative-design .cpl-machine-key { grid-column: auto; padding-bottom: 0; }
+#generative-design .cpl-machine-key-scale { margin-top: 10px; }
+#generative-design .cpl-machine-key-bar span { margin-right: -1px; } /* no hairlines between the colours */
+#generative-design .cpl-demo-row { margin: 0; }
+#generative-design .cpl-demo-slider { height: 40px; }
+
+/* Our copy of its steps gives way to the real ones. On a touch screen it waits to be asked for. */
+#generative-design .is-ready .demo-steps, html:not(.js) #generative-design .demo-steps { display: none; }
+@media (pointer: coarse) { #generative-design .demo-stage:not([data-demo-mounted]) .cpl-demo-panel { display: none; } }
+
+/* Its button, as one of ours */
+#generative-design .cpl-demo-controls > .cpl-machine-action {
+  position: static;
+  order: 4;
+  align-self: flex-start;
+  min-height: 44px;
+  margin-top: 24px;
+  padding: 0 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  background: none;
+  box-shadow: none;
+  color: var(--text);
+  font: 500 0.9375rem/1 var(--font-body);
+  transform: none;
+  backdrop-filter: none;
+}
+
+#generative-design .cpl-demo-controls > .cpl-machine-action:hover { border-color: rgba(255, 255, 255, 0.42); background: rgba(255, 255, 255, 0.05); }
+#generative-design .cpl-demo-controls > .cpl-machine-action.is-primary { min-height: 50px; padding: 0 24px; border-color: var(--text); background: var(--text); color: var(--bg); }
+#generative-design .cpl-demo-controls > .cpl-machine-action.is-primary:hover { border-color: #fff; background: #fff; box-shadow: 0 10px 32px -12px rgba(255, 255, 255, 0.45); }
+
+/* Tablets: the sliders beside the colour key */
+@media (min-width: 640px) and (max-width: 999px) {
+  #generative-design .cpl-demo-controls > .cpl-machine-caption { min-height: 1.2em; }
+  #generative-design .cpl-machine-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 48px; align-items: center; }
+}
+
+@media (min-width: 1000px) {
+  #generative-design .demo-stage { grid-template-columns: minmax(280px, 340px) minmax(0, 1fr); align-items: center; gap: 0; padding-left: var(--edge); }
+  #generative-design .cpl-demo-panel { grid-area: 1 / 1; margin: 0; min-height: 560px; }
+  #generative-design .cpl-demo-view { --poster-top: 0.17; --height: clamp(560px, 70vh, 780px); --below: calc(var(--height) * 0.14); grid-area: 1 / 2; }
+
+  /* a list down the side, like the TALOS-5 stages */
+  #generative-design :is(.cpl-machine-chips, .demo-steps) { grid-template-columns: 1fr; gap: 0; }
+
+  #generative-design :is(.cpl-demo-chip, .demo-steps li) {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    align-items: center;
+    padding: 0;
+    border-top: 0;
+    border-bottom: 1px solid var(--line);
+    font: 500 0.75rem/1.3 var(--font-mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  #generative-design :is(.cpl-demo-chip, .demo-steps li)::before { margin: 0; font: inherit; letter-spacing: inherit; }
+  #generative-design .cpl-demo-controls > .cpl-machine-caption { margin-top: 36px; font-size: 1.75rem; }
 }
