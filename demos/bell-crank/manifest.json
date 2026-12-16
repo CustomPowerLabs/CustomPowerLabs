@@ -7,7 +7,7 @@
   "title": "Let the forces design the part",
   "summary": "A hydraulic cylinder pushes a crank. Watch the crank get redesigned around the forces in it, then load it yourself.",
   "poster": null,
-  "stamp": "f2d8e041ecb0",
+  "stamp": "a6f7a85f5d64",
   "targets": {
     "desktop": {
       "wire_bytes_first_picture": 3145728,
@@ -2030,66 +2030,66 @@
             {
               "id": "basis.drive.displacement",
               "unit": "m/N",
-              "quantisation_max_abs_error": [7.37188088351104e-14, 1.1021739076966242e-13, 8.837375276016246e-14],
-              "package_max_abs_error": 9.345167208405307e-15,
-              "max_abs_error": 1.1956255797806773e-13,
-              "max_rel_error": 9.928392720401931e-06
+              "quantisation_max_abs_error": [7.294165271787278e-14, 1.0930145677434666e-13, 8.815170815523743e-14],
+              "package_max_abs_error": 9.340075422044122e-15,
+              "max_abs_error": 1.1864153219639079e-13,
+              "max_rel_error": 9.914995657600151e-06
             },
             {
               "id": "basis.drive.stress",
               "unit": "Pa/N",
-              "quantisation_max_abs_error": [0.185302734375, 0.14270782470703125, 0.1328125, 0.09537506103515625, 0.0588531494140625, 0.0874176025390625],
-              "package_max_abs_error": 0.005326812455807938,
-              "max_abs_error": 0.19062954683080793,
-              "max_rel_error": 1.4074098937023321e-05
+              "quantisation_max_abs_error": [0.20263671875, 0.14154052734375, 0.1274566650390625, 0.079376220703125, 0.049835205078125, 0.09112548828125],
+              "package_max_abs_error": 0.00548875815223125,
+              "max_abs_error": 0.20812547690223124,
+              "max_rel_error": 1.5392804396695813e-05
             },
             {
               "id": "basis.f1x.displacement",
               "unit": "m/N",
-              "quantisation_max_abs_error": [6.306066779870889e-14, 1.638689184346731e-13, 3.086420008457935e-14],
-              "package_max_abs_error": 8.880606258721752e-16,
-              "max_abs_error": 1.6475697906054528e-13,
-              "max_rel_error": 8.840169308947033e-06
+              "quantisation_max_abs_error": [6.283862319378386e-14, 1.6342482922482304e-13, 3.066991105526995e-14],
+              "package_max_abs_error": 8.881505304785924e-16,
+              "max_abs_error": 1.6431297975530164e-13,
+              "max_rel_error": 8.849990370229512e-06
             },
             {
               "id": "basis.f1x.stress",
               "unit": "Pa/N",
-              "quantisation_max_abs_error": [0.1298828125, 0.0634918212890625, 0.07751941680908203, 0.060638427734375, 0.029848098754882812, 0.062255859375],
-              "package_max_abs_error": 0.00047799895583011676,
-              "max_abs_error": 0.13036081145583012,
-              "max_rel_error": 1.0847655610782563e-05
+              "quantisation_max_abs_error": [0.1319580078125, 0.063018798828125, 0.07763671875, 0.06079530715942383, 0.029739737510681152, 0.06256103515625],
+              "package_max_abs_error": 0.0004681282862293301,
+              "max_abs_error": 0.13242613609872933,
+              "max_rel_error": 1.076205204817235e-05
             },
             {
               "id": "basis.f2z.displacement",
               "unit": "m/N",
-              "quantisation_max_abs_error": [7.016609515630989e-14, 5.728750807065808e-14, 1.031952301389083e-13],
-              "package_max_abs_error": 4.438958547275171e-16,
-              "max_abs_error": 1.0363912599363582e-13,
-              "max_rel_error": 1.2552340174887629e-05
+              "quantisation_max_abs_error": [7.016609515630989e-14, 5.6621374255882984e-14, 1.0302869668521453e-13],
+              "package_max_abs_error": 4.4405840068096747e-16,
+              "max_abs_error": 1.034727550858955e-13,
+              "max_rel_error": 1.2547512577345949e-05
             },
             {
               "id": "basis.f2z.stress",
               "unit": "Pa/N",
-              "quantisation_max_abs_error": [0.099609375, 0.0762939453125, 0.1412353515625, 0.034332275390625, 0.0699615478515625, 0.08173179626464844],
-              "package_max_abs_error": 0.0004791158044099575,
-              "max_abs_error": 0.14171446736690996,
-              "max_rel_error": 9.97904519984727e-06
+              "quantisation_max_abs_error": [0.102783203125, 0.0667877197265625, 0.12255859375, 0.028289794921875, 0.062774658203125, 0.07516860961914062],
+              "package_max_abs_error": 0.0004873469333688263,
+              "max_abs_error": 0.12304594068336883,
+              "max_rel_error": 1.0490015948256328e-05
             },
             {
               "id": "displacement",
               "unit": "m",
-              "quantisation_max_abs_error": [5.929905455559492e-10, 8.87666828930378e-10, 7.09405867382884e-10],
-              "package_max_abs_error": 8.093108990042801e-11,
-              "max_abs_error": 9.68597918830806e-10,
-              "max_rel_error": 1.0000862005895894e-05
+              "quantisation_max_abs_error": [5.893525667488575e-10, 8.803908713161945e-10, 7.09405867382884e-10],
+              "package_max_abs_error": 8.085340983845191e-11,
+              "max_abs_error": 9.612442811546464e-10,
+              "max_rel_error": 9.98848732956066e-06
             },
             {
               "id": "stress",
               "unit": "Pa",
-              "quantisation_max_abs_error": [1492.0, 1148.0, 1068.0, 767.125, 473.34375, 704.0],
-              "package_max_abs_error": 49.33368030182163,
-              "max_abs_error": 1541.3336803018217,
-              "max_rel_error": 1.4149373287266684e-05
+              "quantisation_max_abs_error": [1630.0, 1138.25, 1026.0, 638.3203125, 400.75, 733.0],
+              "package_max_abs_error": 50.624740794448854,
+              "max_abs_error": 1680.6247407944488,
+              "max_rel_error": 1.5455156399120834e-05
             },
             {
               "id": "partial_only",
@@ -2144,125 +2144,125 @@
         "mesh": {
           "simplified": true,
           "max_error_m": 2e-05,
-          "mean_error_m": 3.3643114825863396e-06,
-          "vertices_before": 354795,
-          "vertices_after": 28990,
-          "analysed_vertices": 28990,
-          "triangles": 38924,
-          "triangles_before": 695356,
+          "mean_error_m": 3.600904603599878e-06,
+          "vertices_before": 352893,
+          "vertices_after": 25814,
+          "analysed_vertices": 25814,
+          "triangles": 35732,
+          "triangles_before": 694060,
           "method": "Quadric edge collapse with a certified two-sided distance: every point of the shipped skin is within max_error_m of the skin the run wrote and every point of that skin within it of the shipped one; sharp edges (over 35 degrees) are kept, the vertices on the part's exact features stay on them, and the normals are those of the surface the triangles stand for.",
-          "attained_m": 1.253706439940209e-05,
+          "attained_m": 1.7212260712606483e-05,
           "exact_features": {
             "file": "crank.part.exact.txt",
-            "sha256": "b27ef2b60856ebcdee959d40c87941c4255e7149ca7d54c2a37616128e0bc12d",
+            "sha256": "b9181c808c678315ed5fea2e2e344a86a0f0bf2f059c47572db5adf8ef6c3adb",
             "held": [
               {
                 "id": "p0-wall",
                 "kind": "boss",
-                "vertices_on": 896,
-                "triangles_on": 849,
-                "members_before": 17159,
-                "members_after": 896,
-                "near_not_on": 20,
+                "vertices_on": 747,
+                "triangles_on": 703,
+                "members_before": 16219,
+                "members_after": 747,
+                "near_not_on": 23,
                 "max_deviation_after_m": 6.218110228106699e-10
               },
               {
                 "id": "p0-lo",
                 "kind": "plane",
-                "vertices_on": 301,
-                "triangles_on": 303,
-                "members_before": 6573,
-                "members_after": 301,
+                "vertices_on": 302,
+                "triangles_on": 301,
+                "members_before": 6575,
+                "members_after": 302,
                 "near_not_on": 0,
                 "max_deviation_after_m": 1.0430812810713341e-10
               },
               {
                 "id": "p0-hi",
                 "kind": "plane",
-                "vertices_on": 406,
-                "triangles_on": 407,
-                "members_before": 6560,
-                "members_after": 406,
+                "vertices_on": 399,
+                "triangles_on": 400,
+                "members_before": 6565,
+                "members_after": 399,
                 "near_not_on": 0,
                 "max_deviation_after_m": 1.0430812810713341e-10
               },
               {
                 "id": "p1-wall",
                 "kind": "boss",
-                "vertices_on": 596,
-                "triangles_on": 593,
-                "members_before": 12830,
-                "members_after": 596,
-                "near_not_on": 28,
-                "max_deviation_after_m": 3.2645409361875544e-09
+                "vertices_on": 476,
+                "triangles_on": 488,
+                "members_before": 12074,
+                "members_after": 476,
+                "near_not_on": 33,
+                "max_deviation_after_m": 3.2134339529588107e-09
               },
               {
                 "id": "p1-lo",
                 "kind": "plane",
-                "vertices_on": 296,
+                "vertices_on": 294,
                 "triangles_on": 0,
-                "members_before": 7159,
-                "members_after": 296,
+                "members_before": 7160,
+                "members_after": 294,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.799796102765818e-10
               },
               {
                 "id": "p1-hi",
                 "kind": "plane",
-                "vertices_on": 378,
+                "vertices_on": 329,
                 "triangles_on": 0,
-                "members_before": 7201,
-                "members_after": 378,
+                "members_before": 7181,
+                "members_after": 329,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.799796102765818e-10
               },
               {
                 "id": "p2-wall",
                 "kind": "boss",
-                "vertices_on": 608,
-                "triangles_on": 609,
-                "members_before": 12854,
-                "members_after": 608,
-                "near_not_on": 32,
+                "vertices_on": 539,
+                "triangles_on": 542,
+                "members_before": 12583,
+                "members_after": 539,
+                "near_not_on": 37,
                 "max_deviation_after_m": 3.549613559680753e-09
               },
               {
                 "id": "p2-lo",
                 "kind": "plane",
-                "vertices_on": 307,
+                "vertices_on": 311,
                 "triangles_on": 0,
-                "members_before": 7154,
-                "members_after": 307,
+                "members_before": 7161,
+                "members_after": 311,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.799796102765818e-10
               },
               {
                 "id": "p2-hi",
                 "kind": "plane",
-                "vertices_on": 381,
+                "vertices_on": 340,
                 "triangles_on": 0,
-                "members_before": 7201,
-                "members_after": 381,
+                "members_before": 7179,
+                "members_after": 340,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.799796102765818e-10
               },
               {
                 "id": "bore0",
                 "kind": "bore",
-                "vertices_on": 388,
-                "triangles_on": 403,
+                "vertices_on": 382,
+                "triangles_on": 394,
                 "members_before": 12784,
-                "members_after": 388,
+                "members_after": 382,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.292249372427447e-10
               },
               {
                 "id": "bore1",
                 "kind": "bore",
-                "vertices_on": 277,
-                "triangles_on": 292,
-                "members_before": 7204,
-                "members_after": 277,
+                "vertices_on": 274,
+                "triangles_on": 287,
+                "members_before": 7206,
+                "members_after": 274,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.6375058989207565e-09
               },
@@ -2270,8 +2270,8 @@
                 "id": "bore2",
                 "kind": "bore",
                 "vertices_on": 280,
-                "triangles_on": 297,
-                "members_before": 7204,
+                "triangles_on": 300,
+                "members_before": 7206,
                 "members_after": 280,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.4842644845711757e-09
@@ -2279,52 +2279,52 @@
               {
                 "id": "tongue1_up",
                 "kind": "plane",
-                "vertices_on": 442,
-                "triangles_on": 452,
-                "members_before": 7676,
-                "members_after": 442,
+                "vertices_on": 423,
+                "triangles_on": 430,
+                "members_before": 7776,
+                "members_after": 423,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.799796102765818e-10
               },
               {
                 "id": "tongue1_dn",
                 "kind": "plane",
-                "vertices_on": 452,
-                "triangles_on": 462,
-                "members_before": 7810,
-                "members_after": 452,
+                "vertices_on": 446,
+                "triangles_on": 455,
+                "members_before": 7869,
+                "members_after": 446,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.799796102765818e-10
               },
               {
                 "id": "tongue2_up",
                 "kind": "plane",
-                "vertices_on": 451,
-                "triangles_on": 460,
-                "members_before": 7622,
-                "members_after": 451,
+                "vertices_on": 453,
+                "triangles_on": 462,
+                "members_before": 7771,
+                "members_after": 453,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.799796102765818e-10
               },
               {
                 "id": "tongue2_dn",
                 "kind": "plane",
-                "vertices_on": 465,
-                "triangles_on": 473,
-                "members_before": 7956,
-                "members_after": 465,
+                "vertices_on": 454,
+                "triangles_on": 465,
+                "members_before": 7963,
+                "members_after": 454,
                 "near_not_on": 0,
                 "max_deviation_after_m": 3.799796102765818e-10
               }
             ],
             "analytic_normals": {
               "rule": "A vertex on a bore or a boss wall takes the normal radial from the axis, out of the material (toward the axis for a bore); a vertex on a plane, the plane's normal out of the material; a vertex on two features (a bore's rim on its face) is split, one vertex for each, so the edge is crisp. Every other vertex keeps the normal carried from the skin the run wrote.",
-              "corners_analytic": 16800,
-              "corners_carried": 99972,
-              "rim_vertices_split": 514
+              "corners_analytic": 15681,
+              "corners_carried": 91515,
+              "rim_vertices_split": 393
             }
           },
-          "outside_solid_vertices": 2340,
+          "outside_solid_vertices": 2313,
           "read_through_vertices": 10
         },
         "package": {
@@ -2340,8 +2340,8 @@
             "up": "Y",
             "root_rotation": [-0.70710677, 0.0, 0.0, 0.70710677],
             "surface": "part-surface",
-            "vertices": 28990,
-            "triangles": 38924,
+            "vertices": 25814,
+            "triangles": 35732,
             "cells": 0,
             "identity": {
               "scheme": "none"
@@ -2349,12 +2349,12 @@
             "simplification": {
               "method": "Quadric edge collapse within 2e-05 m (a certified two-sided distance from the skin the run wrote), the part's exact features held, normals carried from the skin it replaces; the maps are made again for the new vertices.",
               "max_error_m": 2e-05,
-              "mean_error_m": 3.3643114825863396e-06
+              "mean_error_m": 3.600904603599878e-06
             },
             "surface_fit": {
-              "max_distance_m": 0.0007499039620161088,
-              "mean_distance_m": 0.0001499805375356316,
-              "outside_vertices": 2340
+              "max_distance_m": 0.0007485332414507856,
+              "mean_distance_m": 0.0001631019011748075,
+              "outside_vertices": 2313
             }
           },
           "fields": [
@@ -2367,15 +2367,15 @@
               "location": "node",
               "components": 3,
               "component_names": ["x", "y", "z"],
-              "count": 54353,
-              "min": [-9.98317e-11, -1.2042489e-08, -6.1153216e-10],
-              "max": [9.53874e-09, 2.4051068e-09, 1.0943906e-08],
+              "count": 54279,
+              "min": [-9.614005e-11, -1.1965868e-08, -5.9290073e-10],
+              "max": [9.458504e-09, 2.3578515e-09, 1.0950029e-08],
               "credibility": "simulated",
               "model": "The response to the cylinder's force across the crank, added to 1.43 times the response to the pushrod's force along the crank: the balance of the crank about its pivot always ties the two together, so they are one field.",
               "storage": {
                 "dtype": "float32",
-                "max_abs_error": 1.1956255797806773e-13,
-                "max_rel_error": 9.928392720401931e-06
+                "max_abs_error": 1.1864153219639079e-13,
+                "max_rel_error": 9.914995657600151e-06
               }
             },
             {
@@ -2387,15 +2387,15 @@
               "location": "node",
               "components": 6,
               "component_names": ["xx", "yy", "zz", "xy", "yz", "zx"],
-              "count": 54353,
-              "min": [-10742.519, -13049.491, -8512.38, -5207.365, -3149.77, -4438.0396],
-              "max": [13544.707, 5655.587, 8884.496, 7293.9272, 4564.5293, 7020.8833],
+              "count": 54279,
+              "min": [-13032.314, -12930.55, -8430.303, -5041.8647, -2141.9805, -4617.8857],
+              "max": [13520.959, 5619.487, 8277.253, 5361.189, 4389.142, 7326.1636],
               "credibility": "simulated",
               "model": "The response to the cylinder's force across the crank, added to 1.43 times the response to the pushrod's force along the crank: the balance of the crank about its pivot always ties the two together, so they are one field.",
               "storage": {
                 "dtype": "float32",
-                "max_abs_error": 0.19062954683080793,
-                "max_rel_error": 1.4074098937023321e-05
+                "max_abs_error": 0.20812547690223124,
+                "max_rel_error": 1.5392804396695813e-05
               }
             },
             {
@@ -2407,15 +2407,15 @@
               "location": "node",
               "components": 3,
               "component_names": ["x", "y", "z"],
-              "count": 54353,
-              "min": [-8.994546e-11, -1.863731e-08, -2.8242095e-09],
-              "max": [8.160296e-09, 2.8261742e-09, 1.2211683e-09],
+              "count": 54279,
+              "min": [-8.640416e-11, -1.8566459e-08, -2.8041347e-09],
+              "max": [8.145458e-09, 2.803336e-09, 1.2154404e-09],
               "credibility": "simulated",
               "model": "The response of the crank to one newton, calculated on a grid of small cubic cells; the value at a point is the average over the cells around it.",
               "storage": {
                 "dtype": "float32",
-                "max_abs_error": 1.6475697906054528e-13,
-                "max_rel_error": 8.840169308947033e-06
+                "max_abs_error": 1.6431297975530164e-13,
+                "max_rel_error": 8.849990370229512e-06
               }
             },
             {
@@ -2427,15 +2427,15 @@
               "location": "node",
               "components": 6,
               "component_names": ["xx", "yy", "zz", "xy", "yz", "zx"],
-              "count": 54353,
-              "min": [-4997.839, -2635.9148, -5891.023, -4405.686, -2183.8179, -3759.8203],
-              "max": [12017.418, 5686.2686, 4269.8384, 3542.1045, 1728.4485, 4394.03],
+              "count": 54279,
+              "min": [-4987.7485, -2636.3364, -5876.6045, -4424.245, -2177.9365, -3761.7344],
+              "max": [12304.915, 5623.3394, 4296.5977, 3544.6042, 1720.3107, 4437.8115],
               "credibility": "simulated",
               "model": "The response of the crank to one newton, calculated on a grid of small cubic cells; the value at a point is the average over the cells around it.",
               "storage": {
                 "dtype": "float32",
-                "max_abs_error": 0.13036081145583012,
-                "max_rel_error": 1.0847655610782563e-05
+                "max_abs_error": 0.13242613609872933,
+                "max_rel_error": 1.076205204817235e-05
               }
             },
             {
@@ -2447,15 +2447,15 @@
               "location": "node",
               "components": 3,
               "component_names": ["x", "y", "z"],
-              "count": 54353,
-              "min": [-9.1850827e-10, -5.2529416e-09, -6.1618253e-09],
-              "max": [8.256558e-09, 2.2378277e-09, 7.362716e-09],
+              "count": 54279,
+              "min": [-9.1887925e-10, -5.207823e-09, -6.164901e-09],
+              "max": [8.2464755e-09, 2.2024351e-09, 7.328191e-09],
               "credibility": "simulated",
               "model": "The response of the crank to one newton, calculated on a grid of small cubic cells; the value at a point is the average over the cells around it.",
               "storage": {
                 "dtype": "float32",
-                "max_abs_error": 1.0363912599363582e-13,
-                "max_rel_error": 1.2552340174887629e-05
+                "max_abs_error": 1.034727550858955e-13,
+                "max_rel_error": 1.2547512577345949e-05
               }
             },
             {
@@ -2467,15 +2467,15 @@
               "location": "node",
               "components": 6,
               "component_names": ["xx", "yy", "zz", "xy", "yz", "zx"],
-              "count": 54353,
-              "min": [-5456.559, -4135.3716, -4307.934, -2019.1313, -4078.8232, -6686.492],
-              "max": [7597.25, 5862.627, 14201.205, 2480.21, 5091.2153, 4027.3691],
+              "count": 54279,
+              "min": [-5384.608, -2998.3813, -4303.454, -2023.6061, -3708.8984, -5814.461],
+              "max": [8083.5005, 5755.7812, 11729.814, 1683.4447, 4517.989, 4038.782],
               "credibility": "simulated",
               "model": "The response of the crank to one newton, calculated on a grid of small cubic cells; the value at a point is the average over the cells around it.",
               "storage": {
                 "dtype": "float32",
-                "max_abs_error": 0.14171446736690996,
-                "max_rel_error": 9.97904519984727e-06
+                "max_abs_error": 0.12304594068336883,
+                "max_rel_error": 1.0490015948256328e-05
               }
             },
             {
@@ -2487,16 +2487,16 @@
               "location": "node",
               "components": 3,
               "component_names": ["x", "y", "z"],
-              "count": 54353,
-              "min": [-8.0289414e-07, -9.685144e-05, -4.9182336e-06],
-              "max": [7.671509e-05, 1.9343017e-05, 8.801612e-05],
+              "count": 54279,
+              "min": [-7.7320414e-07, -9.623522e-05, -4.7683907e-06],
+              "max": [7.60698e-05, 1.8962966e-05, 8.806536e-05],
               "credibility": "derived",
               "model": "The family at its nominal push (the largest pressure, at the crank angle nearest zero): the responses to one newton scaled by that state's forces and added.",
               "derived_from": ["basis.drive.displacement", "basis.f1x.displacement", "basis.f2z.displacement"],
               "storage": {
                 "dtype": "float32",
-                "max_abs_error": 9.68597918830806e-10,
-                "max_rel_error": 1.0000862005895894e-05
+                "max_abs_error": 9.612442811546464e-10,
+                "max_rel_error": 9.98848732956066e-06
               }
             },
             {
@@ -2508,16 +2508,16 @@
               "location": "node",
               "components": 6,
               "component_names": ["xx", "yy", "zz", "xy", "yz", "zx"],
-              "count": 54353,
-              "min": [-86396464.0, -104950232.0, -68460624.0, -41880116.0, -25331954.0, -35692832.0],
-              "max": [108933000.0, 45484928.0, 71453360.0, 58661244.0, 36710124.0, 56465292.0],
+              "count": 54279,
+              "min": [-104812088.0, -103993648.0, -67800520.0, -40549084.0, -17226830.0, -37139240.0],
+              "max": [108742008.0, 45194596.0, 66569616.0, 43117240.0, 35299576.0, 58920504.0],
               "credibility": "derived",
               "model": "The family at its nominal push (the largest pressure, at the crank angle nearest zero): the responses to one newton scaled by that state's forces and added.",
               "derived_from": ["basis.drive.stress", "basis.f1x.stress", "basis.f2z.stress"],
               "storage": {
                 "dtype": "float32",
-                "max_abs_error": 1541.3336803018217,
-                "max_rel_error": 1.4149373287266684e-05
+                "max_abs_error": 1680.6247407944488,
+                "max_rel_error": 1.5455156399120834e-05
               }
             },
             {
@@ -2529,7 +2529,7 @@
               "location": "node",
               "components": 1,
               "component_names": ["flag"],
-              "count": 54353,
+              "count": 54279,
               "min": [0.0],
               "max": [1.0],
               "credibility": "computed",
@@ -2548,7 +2548,7 @@
               "location": "node",
               "components": 1,
               "component_names": ["flag"],
-              "count": 54353,
+              "count": 54279,
               "min": [0.0],
               "max": [1.0],
               "credibility": "computed",
@@ -2567,7 +2567,7 @@
               "location": "node",
               "components": 1,
               "component_names": ["flag"],
-              "count": 54353,
+              "count": 54279,
               "min": [0.0],
               "max": [1.0],
               "credibility": "computed",
@@ -2586,7 +2586,7 @@
               "location": "vertex",
               "components": 1,
               "component_names": ["flag"],
-              "count": 28990,
+              "count": 25814,
               "min": [0.0],
               "max": [1.0],
               "credibility": "computed",
@@ -2605,7 +2605,7 @@
               "location": "node",
               "components": 1,
               "component_names": ["flag"],
-              "count": 54353,
+              "count": 54279,
               "min": [0.0],
               "max": [1.0],
               "credibility": "computed",
@@ -2624,7 +2624,7 @@
               "location": "node",
               "components": 1,
               "component_names": ["flag"],
-              "count": 54353,
+              "count": 54279,
               "min": [0.0],
               "max": [1.0],
               "credibility": "computed",
@@ -2640,19 +2640,19 @@
               "id": "vertex_local",
               "file": "maps/vertex_local.bin",
               "dtype": "float32",
-              "count": 86970
+              "count": 77442
             },
             {
               "id": "vertex_nodes",
               "file": "maps/vertex_nodes.bin",
               "dtype": "uint32",
-              "count": 231920
+              "count": 206512
             },
             {
               "id": "node_position",
               "file": "maps/node_position.bin",
               "dtype": "float32",
-              "count": 163059
+              "count": 162837
             }
           ],
           "states": [
@@ -2729,93 +2729,93 @@
           "files": [
             {
               "path": "basis/basis.drive.displacement.bin",
-              "bytes": 652236,
-              "sha256": "05cb6a40ee7faa4401d9865806e3550014386f43b3e98085cbf98fb3a75c65e8"
+              "bytes": 651348,
+              "sha256": "1937a0221b08fd0e79bd64c359ad5f22a11e7819ace198f1a8a3d0e84da121e5"
             },
             {
               "path": "basis/basis.drive.stress.bin",
-              "bytes": 1304472,
-              "sha256": "01d2990d5e29efa07c9e6927347622e192615aa32f07fcba171802d3a96abd12"
+              "bytes": 1302696,
+              "sha256": "8bb4204549b151ed518aadb7d13836aafe41d27b447bd1435b5bd5a03a54dfba"
             },
             {
               "path": "basis/basis.f1x.displacement.bin",
-              "bytes": 652236,
-              "sha256": "e513ba6bb93621cff0bc3cc893878fa8335bbb44a2afac66363a1dd6c0165068"
+              "bytes": 651348,
+              "sha256": "b15ffd4121ff26acc11191dbd3a0f105b46762acf9435b458f1f430827511d05"
             },
             {
               "path": "basis/basis.f1x.stress.bin",
-              "bytes": 1304472,
-              "sha256": "ba590b91e21310517d069c279aee2fae5d5c0a89159b609db9d5fac998c2f56d"
+              "bytes": 1302696,
+              "sha256": "fa792ba032538aa8516079d02fa6e159e4072394913745039c5e433a902d994b"
             },
             {
               "path": "basis/basis.f2z.displacement.bin",
-              "bytes": 652236,
-              "sha256": "04ef787fcabbaf2e0fe183d26adba6890ffac3cd0a8b4dbbf80ef5eb38184811"
+              "bytes": 651348,
+              "sha256": "6dd212502fcf8275d4c8bc4b2159fb1349d854d4d0ed7759cc1d247d48d171b4"
             },
             {
               "path": "basis/basis.f2z.stress.bin",
-              "bytes": 1304472,
-              "sha256": "66cf55b1f6437027317e90142a8b9c74bba099e39eb1aa93452a619c7c53bff4"
+              "bytes": 1302696,
+              "sha256": "ec620dbea170abff09d1eb0e493b6ea14f147a9024df9de335fe913ddd41a7b4"
             },
             {
               "path": "fields/displacement.bin",
-              "bytes": 652236,
-              "sha256": "2e5b176961cf2f2039c13759eaede13f0a25109dae4f913ab7c7f64c89493ac3"
+              "bytes": 651348,
+              "sha256": "a2f884258158b1ce7eb250d55f9e858de20f90a91493bc34b21916b5f9e0ef28"
             },
             {
               "path": "fields/load.bin",
-              "bytes": 217412,
-              "sha256": "057b65374eda02998034e0ed0c46932fbf985e9f0d1f11744430e0434faa8a5b"
+              "bytes": 217116,
+              "sha256": "2f85b2da0375e71093f39094c74e7ee841bbb8544356372124dca3d90b210cef"
             },
             {
               "path": "fields/meaningful.bin",
-              "bytes": 217412,
-              "sha256": "45d33e03f07ddabde0755c7b573c59fb0a10d9df48683897aec28248c093f484"
+              "bytes": 217116,
+              "sha256": "71afe4dbbd5cc9ae6e6ff1747514fad21f7a09f52d00ac2d72c08e4cc9c9c9c4"
             },
             {
               "path": "fields/outside_solid.bin",
-              "bytes": 115960,
-              "sha256": "57f49b9f72671d29505c7e157e793109e77570f28146529d3c166e29a4a9a174"
+              "bytes": 103256,
+              "sha256": "3e113fbc5909b9a7e348095a0a61a95313d6e9c58bc2380227432e5be947a061"
             },
             {
               "path": "fields/partial_only.bin",
-              "bytes": 217412,
-              "sha256": "273690ee4c6530bab20f9d775d22942ff8b3d5cb457961367268604cfcc1b084"
+              "bytes": 217116,
+              "sha256": "1039cb1ccd361b91aa38e91a59daa382b9c60bb22c761c6308a9565992822845"
             },
             {
               "path": "fields/stress.bin",
-              "bytes": 1304472,
-              "sha256": "35ef40f174aaa638de0bfeb52c55ff4914c8a2fdc76833007c3778f5cf8187b2"
+              "bytes": 1302696,
+              "sha256": "fc154071561397de893de37c2b101a8220ba9118ff6f1f7f1ee7449d28ad4e6e"
             },
             {
               "path": "fields/support.bin",
-              "bytes": 217412,
-              "sha256": "b39d5267f1c778b9da0f58fb88e6f1819e37b9daad29ae3a56a2b4d795a6826e"
+              "bytes": 217116,
+              "sha256": "4a53c527a70363c1a10f4903e133149e44b54974c1d662479f28c927a6181c3f"
             },
             {
               "path": "fields/voxel_boundary.bin",
-              "bytes": 217412,
-              "sha256": "480de71a9d68dcf0b992194ea743586494b6e0b48d650246c0516c89a65ab56c"
+              "bytes": 217116,
+              "sha256": "60d38a2fd500613cc95a76af69faafa4d3959e11e5a7a04d4ef2cab2b4799364"
             },
             {
               "path": "maps/node_position.bin",
-              "bytes": 652236,
-              "sha256": "ae75819cd1a2f2582783eec2bd2c1129843b4c104f9405dd0677f4aa99bc073b"
+              "bytes": 651348,
+              "sha256": "07d21c04aaef835821ad8bcd141ff7ac1ab4456a5dc44b0e3851bfcb8126c1da"
             },
             {
               "path": "maps/vertex_local.bin",
-              "bytes": 347880,
-              "sha256": "b46b340136823841c1612cf55fa0b0d4f81c3a0ba13b61134ce0e78773e1afdb"
+              "bytes": 309768,
+              "sha256": "702b259314bfaa377eab419569a16674056ee45f8ea1f0c82f602207b6d5fe29"
             },
             {
               "path": "maps/vertex_nodes.bin",
-              "bytes": 927680,
-              "sha256": "6d62177adcd0cc21f36301371f1eebb8adc446195ba94aa11d5854a095d32bb0"
+              "bytes": 826048,
+              "sha256": "dcbbaf76fc55fef0051f4367cdf2ce65700ebccbaca9f93f65a7db01122759df"
             },
             {
               "path": "model.glb",
-              "bytes": 1163900,
-              "sha256": "ef35c6c429d0fa0976d4f0671b45d993e9fc7dd7db25aa1ee81257a0d6be41dc"
+              "bytes": 1049372,
+              "sha256": "2ddef8287e2bfffba89984f5325a10952ea33ef3e30f3f31a408a012da09498d"
             }
           ]
         },
@@ -2833,9 +2833,9 @@
               "file": "crank/generative/basis/basis.drive.displacement.q16",
               "dtype": "uint16",
               "components": 3,
-              "count": 54353,
-              "offset": [-9.983169846350393e-11, -1.2042488783947647e-08, -6.11532158245609e-10],
-              "scale": [1.470751701297119e-13, 2.2045617707100942e-13, 1.7632468732641625e-13]
+              "count": 54279,
+              "offset": [-9.614004731206549e-11, -1.1965868296215376e-08, -5.92900728513257e-10],
+              "scale": [1.4579452581672053e-13, 2.18565953549108e-13, 1.7613382248004502e-13]
             }
           },
           {
@@ -2846,9 +2846,9 @@
               "file": "crank/generative/basis/basis.drive.stress.q16",
               "dtype": "uint16",
               "components": 6,
-              "count": 54353,
-              "offset": [-10742.5185546875, -13049.4912109375, -8512.3798828125, -5207.365234375, -3149.77001953125, -4438.03955078125],
-              "scale": [0.3705993070258259, 0.28542119668879223, 0.26545931146047913, 0.19075749569647898, 0.11771266218671321, 0.1748519547045472]
+              "count": 54279,
+              "offset": [-13032.314453125, -12930.5498046875, -8430.302734375, -5041.86474609375, -2141.98046875, -4617.8857421875],
+              "scale": [0.40517698081177994, 0.28305541498579, 0.254940957718204, 0.15874042436770427, 0.09965854213158999, 0.1822545100542649]
             }
           },
           {
@@ -2859,9 +2859,9 @@
               "file": "crank/generative/basis/basis.f1x.displacement.q16",
               "dtype": "uint16",
               "components": 3,
-              "count": 54353,
-              "offset": [-8.994546080165478e-11, -1.8637310361668824e-08, -2.82420953290341e-09],
-              "scale": [1.258906217956335e-13, 3.2751178065517066e-13, 6.172850859103034e-14]
+              "count": 54279,
+              "offset": [-8.64041616033262e-11, -1.8566458592772506e-08, -2.804134702216743e-09],
+              "scale": [1.2561015950744767e-13, 3.260821637376262e-13, 6.133478472873823e-14]
             }
           },
           {
@@ -2872,9 +2872,9 @@
               "file": "crank/generative/basis/basis.f1x.stress.q16",
               "dtype": "uint16",
               "components": 6,
-              "count": 54353,
-              "offset": [-4997.8388671875, -2635.914794921875, -5891.02294921875, -4405.68603515625, -2183.81787109375, -3759.8203125],
-              "scale": [0.2596361766374838, 0.12698837796001183, 0.15504480549515526, 0.12127550968709468, 0.05969735801360914, 0.12441977718251697]
+              "count": 54279,
+              "offset": [-4987.74853515625, -2636.33642578125, -5876.6044921875, -4424.2451171875, -2177.9365234375, -3761.734375],
+              "scale": [0.2638691321312085, 0.12603457360570688, 0.1552331143425269, 0.12159684695558672, 0.059483439267304684, 0.12511705040722515]
             }
           },
           {
@@ -2885,9 +2885,9 @@
               "file": "crank/generative/basis/basis.f2z.displacement.q16",
               "dtype": "uint16",
               "components": 3,
-              "count": 54353,
-              "offset": [-9.185082694429525e-10, -5.252941637223785e-09, -6.161825272243959e-09],
-              "scale": [1.4000253869418876e-13, 1.1430181335389683e-13, 2.0637127468881243e-13]
+              "count": 54279,
+              "offset": [-9.18879250466631e-10, -5.207823061681438e-09, -6.164901034111381e-09],
+              "scale": [1.3985434886590223e-13, 1.1307329190276741e-13, 2.058913859322219e-13]
             }
           },
           {
@@ -2898,9 +2898,9 @@
               "file": "crank/generative/basis/basis.f2z.stress.q16",
               "dtype": "uint16",
               "components": 6,
-              "count": 54353,
-              "offset": [-5456.55908203125, -4135.37158203125, -4307.93408203125, -2019.13134765625, -4078.8232421875, -6686.4921875],
-              "scale": [0.19918835861800946, 0.15255967857108796, 0.28243135973382544, 0.06865554754854276, 0.13992581939755475, 0.16348304460402838]
+              "count": 54279,
+              "offset": [-5384.60791015625, -2998.38134765625, -4303.4541015625, -2023.6060791015625, -3708.8984375, -5814.4609375],
+              "scale": [0.20551016095883878, 0.13357995876487755, 0.24465199595159076, 0.05656596904325933, 0.12553425203374152, 0.15035084946855687]
             }
           },
           {
@@ -2911,9 +2911,9 @@
               "file": "crank/generative/fields/displacement.q16",
               "dtype": "uint16",
               "components": 3,
-              "count": 54353,
-              "offset": [-8.028941351767571e-07, -9.685144323157147e-05, -4.918233571515884e-06],
-              "scale": [1.1828486522667417e-09, 1.7730138114527546e-09, 1.4180872893102519e-09]
+              "count": 54279,
+              "offset": [-7.732041353847308e-07, -9.623522055335343e-05, -4.768390681419987e-06],
+              "scale": [1.1725491157033981e-09, 1.7578116564325686e-09, 1.4165522437778936e-09]
             }
           },
           {
@@ -2924,9 +2924,9 @@
               "file": "crank/generative/fields/stress.q16",
               "dtype": "uint16",
               "components": 6,
-              "count": 54353,
-              "offset": [-86396464.0, -104950232.0, -68460624.0, -41880116.0, -25331954.0, -35692832.0],
-              "scale": [2980.5365682459756, 2295.49340047303, 2134.950545510033, 1534.1628137636378, 946.7014267185474, 1406.242832074464]
+              "count": 54279,
+              "offset": [-104812088.0, -103993648.0, -67800520.0, -40549084.0, -17226830.0, -37139240.0],
+              "scale": [3258.62662699321, 2276.4666819256886, 2050.3568474860763, 1276.6662699320973, 801.5015793087663, 1465.7777370870526]
             }
           },
           {
@@ -2937,7 +2937,7 @@
               "file": "crank/generative/fields/partial_only.q16",
               "dtype": "uint16",
               "components": 1,
-              "count": 54353,
+              "count": 54279,
               "offset": [0.0],
               "scale": [1.5259021896696422e-05]
             }
@@ -2950,7 +2950,7 @@
               "file": "crank/generative/fields/support.q16",
               "dtype": "uint16",
               "components": 1,
-              "count": 54353,
+              "count": 54279,
               "offset": [0.0],
               "scale": [1.5259021896696422e-05]
             }
@@ -2963,7 +2963,7 @@
               "file": "crank/generative/fields/load.q16",
               "dtype": "uint16",
               "components": 1,
-              "count": 54353,
+              "count": 54279,
               "offset": [0.0],
               "scale": [1.5259021896696422e-05]
             }
@@ -2976,7 +2976,7 @@
               "file": "crank/generative/fields/outside_solid.q16",
               "dtype": "uint16",
               "components": 1,
-              "count": 28990,
+              "count": 25814,
               "offset": [0.0],
               "scale": [1.5259021896696422e-05]
             }
@@ -2989,7 +2989,7 @@
               "file": "crank/generative/fields/voxel_boundary.q16",
               "dtype": "uint16",
               "components": 1,
-              "count": 54353,
+              "count": 54279,
               "offset": [0.0],
               "scale": [1.5259021896696422e-05]
             }
@@ -3002,7 +3002,7 @@
               "file": "crank/generative/fields/meaningful.q16",
               "dtype": "uint16",
               "components": 1,
-              "count": 54353,
+              "count": 54279,
               "offset": [0.0],
               "scale": [1.5259021896696422e-05]
             }
@@ -4302,41 +4302,41 @@
           "ratio_tolerance": 1e-09,
           "arbiter": {
             "states": 20,
-            "rows": 54353,
-            "max_von_mises_difference_pa": 2776.8683309964836,
-            "bound_at_worst_pa": 3235.5401401176878,
-            "worst_ratio_of_bound": 0.8063447307305313,
-            "max_von_mises_pa": 155169097.97320127,
-            "statement": "At 20 pseudo-random states of crank angle and pressure, the von Mises stress at every row from the three shipped stress fields equals the one from the five solves they were made from, within the stated quantisation error, and the ratio of the two forces the merge assumes held to its tolerance. Recomputed from the shipped fields and the shipped `meaningful` mask exactly as the page reads them, over all 81 crank angles at 100 and -100 bar: the largest von Mises over the 28024 rows that count is 1.695e+08 Pa (theta 18 degrees, push), a factor of safety of 1.18 against 2e+08 Pa; gate 5's own code gives 1.696e+08 Pa, 1.18; the difference of 809.4 Pa is within the 5097 Pa that the stated quantisation error of the three fields and the merge's ratio tolerance allow."
+            "rows": 54279,
+            "max_von_mises_difference_pa": 2714.1344512850046,
+            "bound_at_worst_pa": 3214.9555259539084,
+            "worst_ratio_of_bound": 0.7721090117828322,
+            "max_von_mises_pa": 130943806.55004808,
+            "statement": "At 20 pseudo-random states of crank angle and pressure, the von Mises stress at every row from the three shipped stress fields equals the one from the five solves they were made from, within the stated quantisation error, and the ratio of the two forces the merge assumes held to its tolerance. Recomputed from the shipped fields and the shipped `meaningful` mask exactly as the page reads them, over all 81 crank angles at 100 and -100 bar: the largest von Mises over the 28012 rows that count is 1.408e+08 Pa (theta 5.5 degrees, push), a factor of safety of 1.42 against 2e+08 Pa; gate 5's own code gives 1.408e+08 Pa, 1.42; the difference of 1087 Pa is within the 4992 Pa that the stated quantisation error of the three fields and the merge's ratio tolerance allow."
           }
         },
         "numbers": {
           "mass_kg": {
-            "value": 0.30434880268928965,
+            "value": 0.30398998694783474,
             "unit": "kg",
-            "volume_m3": 0.00011398831561396616,
+            "volume_m3": 0.00011385392769581826,
             "density_kg_m3": 2670.0,
             "credibility": "computed",
-            "from": "The volume of the analysis part's triangle mesh (sha256 860aa76077a445ca0d4c59f9bccfc97c33848c629a2c6ec1933bb6ea54cac291) times the density of this crank's material (the row 'alsi10mg' of the run's materials table, sha256 bd3bee489a21f7b3093f40695d72f5b5f269be797c6d088acecfad1de7360fdc; the case it was solved from (sha256 140cd85f87b7ffddaf73f7152aba372b3727c55883ad67d5e27b67ab3b21e1db) states the same density); the density is an assumption."
+            "from": "The volume of the analysis part's triangle mesh (sha256 f72bddd1bf0f5d48529053f4a82bbafcc2ae7e0383d957908052086dfdec47f0) times the density of this crank's material (the row 'alsi10mg' of the run's materials table, sha256 bd3bee489a21f7b3093f40695d72f5b5f269be797c6d088acecfad1de7360fdc; the case it was solved from (sha256 140cd85f87b7ffddaf73f7152aba372b3727c55883ad67d5e27b67ab3b21e1db) states the same density); the density is an assumption."
           },
           "peak_stress_pa": {
-            "value": 169550255.1935553,
+            "value": 140835491.72087383,
             "unit": "Pa",
             "credibility": "simulated",
             "excluded_within_m": 0.002,
-            "vertices_counted": 28024,
-            "vertices": 54353,
+            "vertices_counted": 28012,
+            "vertices": 54279,
             "states": 162,
             "worst_state": {
-              "theta_deg": 18.0,
+              "theta_deg": 5.5,
               "pressure_bar": 100.0,
               "direction": "push"
             },
-            "corner_peak_pa": 169550255.1935553,
+            "corner_peak_pa": 140835491.72087383,
             "from": "The largest von Mises stress, the stress tensor combined from the stored unit solutions first, over every crank angle sample at the largest pressure, push and pull, leaving out the vertices within the stated distance of a held or loaded bore (the rows the shipped `meaningful` field marks); the corner peak with nothing left out is stated beside it."
           },
           "factor_of_safety": {
-            "value": 1.1795912649714615,
+            "value": 1.4200965790383728,
             "credibility": "derived",
             "yield_pa": 2e+08,
             "from": "The yield strength over the peak stress above: the lowest factor of safety over every state the controls reach."
@@ -4449,73 +4449,73 @@
     },
     {
       "path": "crank/generative/basis/basis.drive.displacement.q16",
-      "bytes": 326118,
-      "sha256": "6267dabcccb1c1be5065f98eb3ae3018daffbbf7f831626c67760b99d5472c05"
+      "bytes": 325674,
+      "sha256": "15aa0dab37c8b2e61b39b2746db79719da2b2617a9e1c16d0171f03b4980605d"
     },
     {
       "path": "crank/generative/basis/basis.drive.stress.q16",
-      "bytes": 652236,
-      "sha256": "18d62588e9ab8ce9914d29b326beca85bef1798a228701c09868ac16d6f77d1f"
+      "bytes": 651348,
+      "sha256": "31c3946ec32d6d10db0254edc9bd3591c660ff73ff211a6f07038ebd4468e735"
     },
     {
       "path": "crank/generative/basis/basis.f1x.displacement.q16",
-      "bytes": 326118,
-      "sha256": "b63150b3d592fd8de29e903c91daeefbaca4d0095884392f1f2782792415dffd"
+      "bytes": 325674,
+      "sha256": "1c69f1e1b0e45fd52cb271c24dc7a624043e1493e0c1d5137b2ea873bffc33af"
     },
     {
       "path": "crank/generative/basis/basis.f1x.stress.q16",
-      "bytes": 652236,
-      "sha256": "756fd1830f09d4558b2fd1807706cc7ea55389e066d90ea2110208bc44a32e49"
+      "bytes": 651348,
+      "sha256": "de6cc333ce332bf4b6833fbedf27207416e58e30623caf44486e2a91006a4102"
     },
     {
       "path": "crank/generative/basis/basis.f2z.displacement.q16",
-      "bytes": 326118,
-      "sha256": "321ff922d9cd1cc5ce003fde603e928e184de60b60684fb4106834b535aabe39"
+      "bytes": 325674,
+      "sha256": "1d60a02944ac866edc9220406030eccbdc1855006e7b501186b62bd6241bf31e"
     },
     {
       "path": "crank/generative/basis/basis.f2z.stress.q16",
-      "bytes": 652236,
-      "sha256": "72e3666a365b42204a06742f9e1a0fa62d8a2207e23ffac7cee0236e6d2abd04"
+      "bytes": 651348,
+      "sha256": "f8ee342622675fc0e3a2abc82004ab50796843184d073e53d98a83aafb376dda"
     },
     {
       "path": "crank/generative/fields/displacement.q16",
-      "bytes": 326118,
-      "sha256": "9f36f351107f9fc1efea865ed2845bc18b8df1f28a5d8844355644f041de0161"
+      "bytes": 325674,
+      "sha256": "b1f8353ab43b70ea7b8c2c5617e9c62ce768d7fd1fe1dbe5ed5d5f2bafe1bc3d"
     },
     {
       "path": "crank/generative/fields/load.q16",
-      "bytes": 108706,
-      "sha256": "b16ad78d227a6153edcdd1a3cf0bf2a7e0ddecff7110305c5b33f1980beb62a5"
+      "bytes": 108558,
+      "sha256": "3e9698946b07e5f361731c0713c5ef5cae404f7ae5deded5e9f072259a8f8801"
     },
     {
       "path": "crank/generative/fields/meaningful.q16",
-      "bytes": 108706,
-      "sha256": "94c3ca232c3ec71387d6dc8635fa81ec280cb8415586cc08d9a4b973cbc6ac85"
+      "bytes": 108558,
+      "sha256": "77aa3b6eac2f27e4ca81edf04b6ac005f60dbc9ac82c5e022cf4a63ac71871fd"
     },
     {
       "path": "crank/generative/fields/outside_solid.q16",
-      "bytes": 57980,
-      "sha256": "f8eca4ad650643fe633220b84995a7baff21c402854dfcdeea13ff0424548043"
+      "bytes": 51628,
+      "sha256": "7d27e3437b33294988f3e183add44c30be055a31d037e6952a4897af7fef8f4c"
     },
     {
       "path": "crank/generative/fields/partial_only.q16",
-      "bytes": 108706,
-      "sha256": "46229736f5e919e124c25a65b61989ca4bb956da7802e65a5a2fe9fb41f170bd"
+      "bytes": 108558,
+      "sha256": "586f6e5c54462066031c91573fbc49be9c00e963070ff858c59b95c1edf3c728"
     },
     {
       "path": "crank/generative/fields/stress.q16",
-      "bytes": 652236,
-      "sha256": "be0376f64954f9474bf39816faaecdce54d67a3f1ab1508e085613e906614121"
+      "bytes": 651348,
+      "sha256": "6f5bcb89420df790ebec27189d0175068856d8c29bf2e3179b840e02b1a2c88c"
     },
     {
       "path": "crank/generative/fields/support.q16",
-      "bytes": 108706,
-      "sha256": "a95fac00101a8fe117ebfe51fcf99b14e8df112ffa48811b703e4ec43ff45282"
+      "bytes": 108558,
+      "sha256": "35f6fa7fe247337f58cfbd0a5558fcda203235cfd37ed2c31821ab8f2a1339d0"
     },
     {
       "path": "crank/generative/fields/voxel_boundary.q16",
-      "bytes": 108706,
-      "sha256": "567d0f55507478c6ae141c60f9dffb19eb3e9b2b6b5caf8945f65e87e5fa0c1c"
+      "bytes": 108558,
+      "sha256": "24acce42e36bff2bd26069c9bc4f857df2f2cb2ff03d427ecbbabe70840ccded"
     },
     {
       "path": "crank/generative/history-model.glb",
@@ -4729,23 +4729,23 @@
     },
     {
       "path": "crank/generative/maps/node_position.bin",
-      "bytes": 652236,
-      "sha256": "ae75819cd1a2f2582783eec2bd2c1129843b4c104f9405dd0677f4aa99bc073b"
+      "bytes": 651348,
+      "sha256": "07d21c04aaef835821ad8bcd141ff7ac1ab4456a5dc44b0e3851bfcb8126c1da"
     },
     {
       "path": "crank/generative/maps/vertex_local.bin",
-      "bytes": 347880,
-      "sha256": "b46b340136823841c1612cf55fa0b0d4f81c3a0ba13b61134ce0e78773e1afdb"
+      "bytes": 309768,
+      "sha256": "702b259314bfaa377eab419569a16674056ee45f8ea1f0c82f602207b6d5fe29"
     },
     {
       "path": "crank/generative/maps/vertex_nodes.bin",
-      "bytes": 927680,
-      "sha256": "6d62177adcd0cc21f36301371f1eebb8adc446195ba94aa11d5854a095d32bb0"
+      "bytes": 826048,
+      "sha256": "dcbbaf76fc55fef0051f4367cdf2ce65700ebccbaca9f93f65a7db01122759df"
     },
     {
       "path": "crank/generative/model.glb",
-      "bytes": 1163900,
-      "sha256": "ef35c6c429d0fa0976d4f0671b45d993e9fc7dd7db25aa1ee81257a0d6be41dc"
+      "bytes": 1049372,
+      "sha256": "2ddef8287e2bfffba89984f5325a10952ea33ef3e30f3f31a408a012da09498d"
     },
     {
       "path": "machine.glb",
@@ -4767,6 +4767,430 @@
       "bytes": 140,
       "sha256": "9b9f3198d951f27ef772c99b1e3c038e1ded56a027824ba781bb8346fae4f392"
     }
-  ]
+  ],
+  "packed": {
+    "crank/conventional/basis/basis.drive.displacement.q16": {
+      "file": "crank/conventional/basis/basis.drive.displacement.q16.pack",
+      "bytes": 589153,
+      "method": "delta16",
+      "components": 3
+    },
+    "crank/conventional/basis/basis.drive.stress.q16": {
+      "file": "crank/conventional/basis/basis.drive.stress.q16.pack",
+      "bytes": 1228186,
+      "method": "delta16",
+      "components": 6
+    },
+    "crank/conventional/basis/basis.f1x.displacement.q16": {
+      "file": "crank/conventional/basis/basis.f1x.displacement.q16.pack",
+      "bytes": 540383,
+      "method": "delta16",
+      "components": 3
+    },
+    "crank/conventional/basis/basis.f1x.stress.q16": {
+      "file": "crank/conventional/basis/basis.f1x.stress.q16.pack",
+      "bytes": 1104235,
+      "method": "delta16",
+      "components": 6
+    },
+    "crank/conventional/basis/basis.f2z.displacement.q16": {
+      "file": "crank/conventional/basis/basis.f2z.displacement.q16.pack",
+      "bytes": 502519,
+      "method": "delta16",
+      "components": 3
+    },
+    "crank/conventional/basis/basis.f2z.stress.q16": {
+      "file": "crank/conventional/basis/basis.f2z.stress.q16.pack",
+      "bytes": 938813,
+      "method": "delta16",
+      "components": 6
+    },
+    "crank/conventional/fields/displacement.q16": {
+      "file": "crank/conventional/fields/displacement.q16.pack",
+      "bytes": 589164,
+      "method": "delta16",
+      "components": 3
+    },
+    "crank/conventional/fields/load.q16": {
+      "file": "crank/conventional/fields/load.q16.pack",
+      "bytes": 1242,
+      "method": "delta16",
+      "components": 1
+    },
+    "crank/conventional/fields/meaningful.q16": {
+      "file": "crank/conventional/fields/meaningful.q16.pack",
+      "bytes": 7475,
+      "method": "delta16",
+      "components": 1
+    },
+    "crank/conventional/fields/outside_solid.q16": {
+      "file": "crank/conventional/fields/outside_solid.q16.pack",
+      "bytes": 2256,
+      "method": "gzip"
+    },
+    "crank/conventional/fields/partial_only.q16": {
+      "file": "crank/conventional/fields/partial_only.q16.pack",
+      "bytes": 7356,
+      "method": "delta16",
+      "components": 1
+    },
+    "crank/conventional/fields/stress.q16": {
+      "file": "crank/conventional/fields/stress.q16.pack",
+      "bytes": 1228082,
+      "method": "delta16",
+      "components": 6
+    },
+    "crank/conventional/fields/support.q16": {
+      "file": "crank/conventional/fields/support.q16.pack",
+      "bytes": 1488,
+      "method": "delta16",
+      "components": 1
+    },
+    "crank/conventional/fields/voxel_boundary.q16": {
+      "file": "crank/conventional/fields/voxel_boundary.q16.pack",
+      "bytes": 7388,
+      "method": "delta16",
+      "components": 1
+    },
+    "crank/conventional/maps/node_position.bin": {
+      "file": "crank/conventional/maps/node_position.bin.pack",
+      "bytes": 639711,
+      "method": "gzip"
+    },
+    "crank/conventional/maps/vertex_local.bin": {
+      "file": "crank/conventional/maps/vertex_local.bin.pack",
+      "bytes": 167445,
+      "method": "gzip"
+    },
+    "crank/conventional/maps/vertex_nodes.bin": {
+      "file": "crank/conventional/maps/vertex_nodes.bin.pack",
+      "bytes": 208388,
+      "method": "gzip"
+    },
+    "crank/conventional/model.glb": {
+      "file": "crank/conventional/model.glb.pack",
+      "bytes": 461943,
+      "method": "gzip"
+    },
+    "crank/generative/basis/basis.drive.displacement.q16": {
+      "file": "crank/generative/basis/basis.drive.displacement.q16.pack",
+      "bytes": 205584,
+      "method": "delta16",
+      "components": 3
+    },
+    "crank/generative/basis/basis.drive.stress.q16": {
+      "file": "crank/generative/basis/basis.drive.stress.q16.pack",
+      "bytes": 481640,
+      "method": "delta16",
+      "components": 6
+    },
+    "crank/generative/basis/basis.f1x.displacement.q16": {
+      "file": "crank/generative/basis/basis.f1x.displacement.q16.pack",
+      "bytes": 193335,
+      "method": "delta16",
+      "components": 3
+    },
+    "crank/generative/basis/basis.f1x.stress.q16": {
+      "file": "crank/generative/basis/basis.f1x.stress.q16.pack",
+      "bytes": 463989,
+      "method": "delta16",
+      "components": 6
+    },
+    "crank/generative/basis/basis.f2z.displacement.q16": {
+      "file": "crank/generative/basis/basis.f2z.displacement.q16.pack",
+      "bytes": 183331,
+      "method": "delta16",
+      "components": 3
+    },
+    "crank/generative/basis/basis.f2z.stress.q16": {
+      "file": "crank/generative/basis/basis.f2z.stress.q16.pack",
+      "bytes": 440753,
+      "method": "delta16",
+      "components": 6
+    },
+    "crank/generative/fields/displacement.q16": {
+      "file": "crank/generative/fields/displacement.q16.pack",
+      "bytes": 205590,
+      "method": "delta16",
+      "components": 3
+    },
+    "crank/generative/fields/load.q16": {
+      "file": "crank/generative/fields/load.q16.pack",
+      "bytes": 767,
+      "method": "gzip"
+    },
+    "crank/generative/fields/meaningful.q16": {
+      "file": "crank/generative/fields/meaningful.q16.pack",
+      "bytes": 3910,
+      "method": "gzip"
+    },
+    "crank/generative/fields/outside_solid.q16": {
+      "file": "crank/generative/fields/outside_solid.q16.pack",
+      "bytes": 2153,
+      "method": "delta16",
+      "components": 1
+    },
+    "crank/generative/fields/partial_only.q16": {
+      "file": "crank/generative/fields/partial_only.q16.pack",
+      "bytes": 4173,
+      "method": "gzip"
+    },
+    "crank/generative/fields/stress.q16": {
+      "file": "crank/generative/fields/stress.q16.pack",
+      "bytes": 481637,
+      "method": "delta16",
+      "components": 6
+    },
+    "crank/generative/fields/support.q16": {
+      "file": "crank/generative/fields/support.q16.pack",
+      "bytes": 719,
+      "method": "gzip"
+    },
+    "crank/generative/fields/voxel_boundary.q16": {
+      "file": "crank/generative/fields/voxel_boundary.q16.pack",
+      "bytes": 3933,
+      "method": "gzip"
+    },
+    "crank/generative/history-model.glb": {
+      "file": "crank/generative/history-model.glb.pack",
+      "bytes": 87766,
+      "method": "gzip"
+    },
+    "crank/generative/history/classes.bin": {
+      "file": "crank/generative/history/classes.bin.pack",
+      "bytes": 482,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0001.bin": {
+      "file": "crank/generative/history/iter-0001.bin.pack",
+      "bytes": 8840,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0002.bin": {
+      "file": "crank/generative/history/iter-0002.bin.pack",
+      "bytes": 17259,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0010.bin": {
+      "file": "crank/generative/history/iter-0010.bin.pack",
+      "bytes": 21764,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0020.bin": {
+      "file": "crank/generative/history/iter-0020.bin.pack",
+      "bytes": 24154,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0032.bin": {
+      "file": "crank/generative/history/iter-0032.bin.pack",
+      "bytes": 24164,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0054.bin": {
+      "file": "crank/generative/history/iter-0054.bin.pack",
+      "bytes": 23112,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0066.bin": {
+      "file": "crank/generative/history/iter-0066.bin.pack",
+      "bytes": 21588,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0074.bin": {
+      "file": "crank/generative/history/iter-0074.bin.pack",
+      "bytes": 16905,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0080.bin": {
+      "file": "crank/generative/history/iter-0080.bin.pack",
+      "bytes": 16561,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0082.bin": {
+      "file": "crank/generative/history/iter-0082.bin.pack",
+      "bytes": 11057,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0084.bin": {
+      "file": "crank/generative/history/iter-0084.bin.pack",
+      "bytes": 10958,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0088.bin": {
+      "file": "crank/generative/history/iter-0088.bin.pack",
+      "bytes": 10844,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0090.bin": {
+      "file": "crank/generative/history/iter-0090.bin.pack",
+      "bytes": 10821,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0092.bin": {
+      "file": "crank/generative/history/iter-0092.bin.pack",
+      "bytes": 7353,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0094.bin": {
+      "file": "crank/generative/history/iter-0094.bin.pack",
+      "bytes": 7344,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0096.bin": {
+      "file": "crank/generative/history/iter-0096.bin.pack",
+      "bytes": 7334,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0098.bin": {
+      "file": "crank/generative/history/iter-0098.bin.pack",
+      "bytes": 7315,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0100.bin": {
+      "file": "crank/generative/history/iter-0100.bin.pack",
+      "bytes": 7312,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0106.bin": {
+      "file": "crank/generative/history/iter-0106.bin.pack",
+      "bytes": 7321,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0112.bin": {
+      "file": "crank/generative/history/iter-0112.bin.pack",
+      "bytes": 7254,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0120.bin": {
+      "file": "crank/generative/history/iter-0120.bin.pack",
+      "bytes": 7190,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0128.bin": {
+      "file": "crank/generative/history/iter-0128.bin.pack",
+      "bytes": 7193,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0138.bin": {
+      "file": "crank/generative/history/iter-0138.bin.pack",
+      "bytes": 7137,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0146.bin": {
+      "file": "crank/generative/history/iter-0146.bin.pack",
+      "bytes": 7118,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0158.bin": {
+      "file": "crank/generative/history/iter-0158.bin.pack",
+      "bytes": 7101,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0166.bin": {
+      "file": "crank/generative/history/iter-0166.bin.pack",
+      "bytes": 7116,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0170.bin": {
+      "file": "crank/generative/history/iter-0170.bin.pack",
+      "bytes": 7127,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0176.bin": {
+      "file": "crank/generative/history/iter-0176.bin.pack",
+      "bytes": 7087,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0186.bin": {
+      "file": "crank/generative/history/iter-0186.bin.pack",
+      "bytes": 7081,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0200.bin": {
+      "file": "crank/generative/history/iter-0200.bin.pack",
+      "bytes": 7057,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0216.bin": {
+      "file": "crank/generative/history/iter-0216.bin.pack",
+      "bytes": 7005,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0232.bin": {
+      "file": "crank/generative/history/iter-0232.bin.pack",
+      "bytes": 7005,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0250.bin": {
+      "file": "crank/generative/history/iter-0250.bin.pack",
+      "bytes": 6988,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0272.bin": {
+      "file": "crank/generative/history/iter-0272.bin.pack",
+      "bytes": 6968,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0294.bin": {
+      "file": "crank/generative/history/iter-0294.bin.pack",
+      "bytes": 6982,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0306.bin": {
+      "file": "crank/generative/history/iter-0306.bin.pack",
+      "bytes": 6971,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0310.bin": {
+      "file": "crank/generative/history/iter-0310.bin.pack",
+      "bytes": 6983,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0324.bin": {
+      "file": "crank/generative/history/iter-0324.bin.pack",
+      "bytes": 6956,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0348.bin": {
+      "file": "crank/generative/history/iter-0348.bin.pack",
+      "bytes": 6945,
+      "method": "gzip"
+    },
+    "crank/generative/history/iter-0376.bin": {
+      "file": "crank/generative/history/iter-0376.bin.pack",
+      "bytes": 6922,
+      "method": "gzip"
+    },
+    "crank/generative/maps/node_position.bin": {
+      "file": "crank/generative/maps/node_position.bin.pack",
+      "bytes": 145768,
+      "method": "gzip"
+    },
+    "crank/generative/maps/vertex_local.bin": {
+      "file": "crank/generative/maps/vertex_local.bin.pack",
+      "bytes": 211239,
+      "method": "gzip"
+    },
+    "crank/generative/maps/vertex_nodes.bin": {
+      "file": "crank/generative/maps/vertex_nodes.bin.pack",
+      "bytes": 152800,
+      "method": "gzip"
+    },
+    "crank/generative/model.glb": {
+      "file": "crank/generative/model.glb.pack",
+      "bytes": 598337,
+      "method": "gzip"
+    },
+    "machine.glb": {
+      "file": "machine.glb.pack",
+      "bytes": 1898751,
+      "method": "gzip"
+    },
+    "motion.bin": {
+      "file": "motion.bin.pack",
+      "bytes": 6413,
+      "method": "gzip"
+    }
+  }
 }
 
